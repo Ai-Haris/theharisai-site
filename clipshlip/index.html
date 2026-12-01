@@ -267,6 +267,47 @@ animation:qa 6s linear infinite;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0
 }
 @media (prefers-reduced-motion:reduce){.qs{animation:none}.hs-dev,.hs-copy>*,.hs-cap .w{animation:none}}
 
+/* ===== Hero v3: one clean grid, copy left, clips right ===== */
+.hx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center;padding:64px 0 24px}
+.hx-copy{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.hx-badge{display:inline-flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border-radius:99px;border:1px solid var(--line2);background:rgba(255,255,255,.04);font-size:13px;font-weight:600;color:var(--sec)}
+.hx-badge b{font:800 12px Outfit,sans-serif;background:var(--lime);color:#0b0b0c;padding:3px 10px;border-radius:99px}
+.hx-h{font-weight:900;font-size:clamp(40px,5vw,68px);line-height:.98;letter-spacing:-.045em;margin:0}
+.hx-lead{margin:0;max-width:46ch;font-size:18px;line-height:1.55;color:var(--sec)}
+.hx-cta{display:flex;flex-direction:column;gap:12px;margin-top:4px}
+.hx-dl{display:inline-flex;align-items:center;gap:14px;padding:12px 26px 12px 12px;border-radius:16px;background:var(--lime);color:#0b0b0c;text-decoration:none;box-shadow:0 20px 50px -22px rgba(212,255,58,.75);transition:transform .15s ease,filter .15s ease}
+.hx-dl:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.hx-dl .ic{width:44px;height:44px;border-radius:12px;background:#0b0b0c;color:var(--lime);display:flex;align-items:center;justify-content:center}
+.hx-dl .ic svg{width:21px;height:21px}
+.hx-dl .tx{display:flex;flex-direction:column;line-height:1.2}
+.hx-dl .tx b{font:800 19px Outfit,sans-serif;letter-spacing:-.01em}
+.hx-dl .tx small{font-size:12.5px;font-weight:600;color:rgba(11,11,12,.68)}
+.hx-alt{display:flex;gap:18px;align-items:center;font-size:13.5px;color:var(--mut)}
+.hx-alt a{color:var(--sec);font-weight:600}
+.hx-soon{display:inline-flex;align-items:center;gap:8px}
+.hx-soon::before{content:"";width:6px;height:6px;border-radius:50%;background:#ffb347}
+.hx-stats{display:flex;align-items:center;gap:20px;width:100%;max-width:460px;padding-top:20px;border-top:1px solid var(--line)}
+.hx-stat{display:flex;flex-direction:column;line-height:1}
+.hx-stat b{font:900 34px Outfit,sans-serif;letter-spacing:-.03em}
+.hx-stat span{font-size:12.5px;color:var(--mut);margin-top:6px}
+.hx-prog{flex:1;display:flex;flex-direction:column;gap:7px;font-size:12px;color:var(--mut);text-align:right}
+.hx-prog .track{height:6px;margin:0}
+.hx-points{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.hx-points li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--sec)}
+.hx-points li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lime)}
+.hx-show{display:flex;flex-direction:column;align-items:center;gap:18px}
+.hx-devs{position:relative;width:100%;aspect-ratio:1/0.92;container-type:size}
+.hx-devs::before{content:"";position:absolute;inset:8% 10%;border-radius:50%;background:radial-gradient(closest-side,rgba(212,255,58,.16),transparent);filter:blur(30px);z-index:0}
+.hx-tabs{display:inline-flex;gap:4px;padding:5px;border-radius:99px;background:rgba(20,21,23,.9);border:1px solid var(--line2)}
+.hx-tabs button{position:relative;overflow:hidden;border:0;cursor:pointer;padding:9px 20px;border-radius:99px;background:none;color:var(--sec);font:700 14px Inter,sans-serif}
+.hx-tabs button.on{background:var(--lime);color:#0b0b0c}
+.hx-tabs button i{position:absolute;left:0;bottom:0;height:2px;width:0;background:rgba(11,11,12,.45)}
+.hx-note{margin:0;min-height:1.5em;font-size:14px;color:var(--mut);text-align:center;max-width:52ch}
+.hx-devs .hs-dev{position:absolute;z-index:2}
+.hx-devs .hs-phone,.hx-devs .hs-land{box-shadow:0 0 0 1.5px #34343a,0 0 0 4px #0c0c0d,0 40px 70px -24px #000}
+@media (max-width:980px){.hx{grid-template-columns:1fr;gap:40px;padding-top:40px}.hx-show{order:2}}
+@media (max-width:520px){.hx-dl{width:100%}.hx-tabs button{padding:8px 14px}}
+
 </style>
 </head>
 <body>
@@ -286,38 +327,26 @@ animation:qa 6s linear infinite;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0
 </header>
 
 <main id="top">
-<div class="wrap hero2">
-<div class="hrow">
-<h1 class="hh">Your next <span class="lime">viral clip</span> is already in the stream.</h1>
-<span class="hsub">Gaming · IRL · Podcasts, free on your own PC</span>
+<div class="wrap hx">
+<div class="hx-copy">
+<span class="hx-badge"><b id="ver">v2.0.0</b>Free for Windows · Runs on your own PC</span>
+<h1 class="hx-h">Your next <span class="lime">viral clip</span> is already in the stream.</h1>
+<p class="hx-lead">ClipShlip turns long gaming streams, IRL vlogs and podcasts into vertical clips with captions. A free AI on your PC picks the moments worth posting.</p>
+<div class="hx-cta">
+<a class="hx-dl" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6l7.4-1v7H3V5.6zm0 12.8l7.4 1v-7H3v6zm8.2 1.1L21 21v-8.6h-9.8v7.1zm0-15V11.6H21V3l-9.8 1.5z"/></svg></span><span class="tx"><b>Download for Windows</b><small data-meta="win">Windows 10 and 11 · .EXE · 196 MB · v2.0.0</small></span></a>
+<div class="hx-alt"><span class="hx-soon">Mac: coming soon</span><a href="#install">Install help</a></div>
 </div>
-<div class="hgrid">
-<section class="qs" aria-label="Download ClipShlip">
-<div class="qs-top">
-<span class="qs-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></span>
-<span class="qs-t"><b>Get ClipShlip 2</b><small>Free for Windows. No account, no key, no watermark.</small></span>
-<span class="vchip" id="ver">v2.0.0</span>
+<div class="hx-stats" aria-live="polite">
+<div class="hx-stat"><b id="dlnum">35,923</b><span>downloads</span></div>
+<div class="hx-prog"><div class="track" role="progressbar" aria-label="Downloads toward the next milestone" aria-valuemin="0" aria-valuemax="100" id="dlbar"><i></i></div><span id="dlnext">Next stop 40,000</span></div>
 </div>
-<a class="dlbig" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe">
-<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6l7.4-1v7H3V5.6zm0 12.8l7.4 1v-7H3v6zm8.2 1.1L21 21v-8.6h-9.8v7.1zm0-15V11.6H21V3l-9.8 1.5z"/></svg></span>
-<span class="tx"><b>Download for Windows</b><small data-meta="win">Windows 10 and 11 · .EXE · 196 MB · v2.0.0</small></span>
-<span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6l6 6-6 6"/></svg></span>
-</a>
-<div class="qs-row">
-<div class="mac" aria-disabled="true" title="ClipShlip 2 for Mac is coming soon"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6s1.8-.8 3.3-.8 2 .8 3.3.8 2.2-1.3 3-2.5c1-1.4 1.3-2.7 1.4-2.8-.1 0-2.7-1-2.7-4.3zM14 5.3c.7-.8 1.2-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.5 2.9-1.3z"/></svg></span><span class="tx"><b>Mac</b><small>Apple Silicon, M1 and later</small></span><span class="soon">Coming soon</span></div>
-<a class="qs-help" href="#install">Windows blocked it?<br><b>Install help</b></a>
+<ul class="hx-points"><li>No account, no API key, no watermark</li><li>YouTube, Twitch, Kick and 1000+ sites, or any file</li><li>Faster on NVIDIA graphics cards</li></ul>
 </div>
-<span class="works">Clip from YouTube, Twitch, Kick, TikTok and 1000+ sites, or any video file.</span>
-</section>
-<section class="cc" aria-label="Downloads so far" aria-live="polite">
-<span class="cc-k">Downloads so far</span>
-<b class="cc-n" id="dlnum">35,923</b>
-<div class="track" role="progressbar" aria-label="Downloads toward the next milestone" aria-valuemin="0" aria-valuemax="100" id="dlbar"><i></i></div>
-<div class="cc-row"><span>All ClipShlip versions</span><span id="dlnext">Next stop 40,000</span></div>
-<ul class="ticks"><li>Runs on your own PC, your video never leaves it</li><li>A free AI picks the moments worth posting</li><li>Faster on NVIDIA graphics cards</li></ul>
-</section>
+<div class="hx-show">
+<div class="hx-devs" id="hs" aria-label="Example clips ClipShlip makes"></div>
+<div class="hx-tabs" role="tablist" aria-label="Clip type"></div>
+<p class="hx-note" id="hsnote"></p>
 </div>
-<div class="hs-stage" id="hs" aria-label="What ClipShlip makes"></div>
 </div>
 
 <section id="screens">
@@ -468,46 +497,42 @@ fetch(API+'?click=win',{method:'POST',keepalive:true}).then(function(r){return r
 /* Screen tabs: the three app screens, recorded from the app */
 var tabs=$$('.steps3 button'),scr=$('#scr');tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');
 scr.poster='media/'+t.dataset.v+'.webp';scr.src='media/'+t.dataset.v+'.mp4';scr.play().catch(function(){});$('#tabcap').textContent=t.dataset.cap})});
-/* Showcase: the same three slides as the app's Home, with the Google Flow videos (AI people only). */
+/* Showcase: three clip types from the app's Home, played with the Google Flow videos (AI people only). */
 var M=function(n){return 'media/'+n};
 var SL=[
-{name:'Gaming',title:['Gaming clips that ','hit','.'],sub:'Webcam and gameplay stacked the way streamers post them, with loud captions on every big moment.',lays:['Cam on top','Cam at bottom','Gameplay only'],bg:'city-chase',
+{name:'Gaming',note:'Webcam and gameplay stacked the way streamers post them, with loud captions on every big moment.',
 devs:[{k:'phone',panes:[['streamer','50% 30%'],['city-chase','58% 55%']],cap:{s:'glow',t:'NO WAY HE ESCAPED THAT',y:50,p:3}},
 {k:'phone',panes:[['battle-royale','52% 50%'],['streamer','50% 28%']],cap:{s:'electric',t:'CLUTCH ONE VERSUS FOUR',y:50,p:2}},
-{k:'wide',panes:[['city-chase','50% 50%']],chan:'@ClipShlip',cap:{s:'shake',t:'watch this drift into the pier',y:78,p:4}}]},
-{name:'IRL',title:['IRL moments, ','wide or tall','.'],sub:'Keep the wide street shot with clean subtitles, or follow the face in 9:16 with a word box that pops.',lays:['Wide 16:9 subtitles','Follow face 9:16','Square 1:1'],bg:'irl-street',
-devs:[{k:'wide',panes:[['irl-street','50% 50%']],live:1,cap:{s:'sub',t:'this street food market goes crazy at night',y:84,p:5,box:1}},
-{k:'phone',panes:[['irl-street','50% 40%']],live:1,cap:{s:'marker',t:'you have to try this place',y:70,p:3}},
+{k:'phone',panes:[['city-chase','50% 50%']],cap:{s:'shake',t:'watch this drift into the pier',y:74,p:3}}]},
+{name:'IRL',note:'Follow the face in 9:16, keep the street wide in a square, captions that pop on every word.',
+devs:[{k:'phone',panes:[['irl-street','50% 40%']],live:1,cap:{s:'marker',t:'you have to try this place',y:72,p:3}},
+{k:'phone',panes:[['irl-street','35% 45%']],cap:{s:'glow',t:'this market goes crazy at night',y:72,p:3}},
 {k:'square',panes:[['irl-street','50% 45%']],cap:{s:'box',t:'street food at two am hits different',y:80,p:3,box:1}}]},
-{name:'Podcast',title:['Podcasts, ','both voices','.'],sub:'Two hosts stacked for the back and forth, or follow whoever is talking, with boxed subtitles people can read.',lays:['Two stacked','Follow the speaker','Wide boxed subtitles'],bg:'podcast',
+{name:'Podcast',note:'Two hosts stacked for the back and forth, or follow whoever is talking, with boxed captions.',
 devs:[{k:'phone',panes:[['podcast','24% 40%'],['podcast','88% 42%']],cap:{s:'karaoke',t:'this changed everything for me',y:50,p:3,box:1}},
-{k:'phone',panes:[['podcast','88% 42%']],cap:{s:'type',t:'most people get this wrong',y:72,p:3}},
-{k:'wide',panes:[['podcast','50% 50%']],cap:{s:'pod',t:'the one habit that made us money',y:84,p:4,box:1}}]}];
-var SLOT=[1,0,2],PH=9/19.3,DUR=7000,stage=$('#hs');
-if(stage){
-var timers=[],cur=0,lit=0,t0=0,raf=0,bars=[];
-stage.innerHTML=SL.map(function(s,i){return '<div class="hs-bg'+(i?'':' on')+'" style="background-image:url('+M(s.bg)+'.webp)"></div>'}).join('')+
-'<div class="hs-shade"></div><div class="hs-copy"></div><div class="hs-devs"></div><div class="hs-nav">'+SL.map(function(s,i){return '<button type="button"'+(i?'':' class="on"')+'><span class="hs-bar"><i></i></span><span>'+s.name+'</span></button>'}).join('')+'</div>';
-var copy=stage.querySelector('.hs-copy'),devs=stage.querySelector('.hs-devs'),bgs=stage.querySelectorAll('.hs-bg'),navs=stage.querySelectorAll('.hs-nav button');
-navs.forEach(function(b,i){bars[i]=b.querySelector('i');b.addEventListener('click',function(){go(i)})});
-function vid(n,pos,blur){return '<video src="'+M(n)+'.mp4" poster="'+M(n)+'.webp" autoplay muted loop playsinline preload="auto" style="object-position:'+pos+'"></video>'}
-function place(kind,slot,W,H){var h,w;if(kind==='wide'){h=H*(slot===1?.5:.42);w=h*(19.3/9);var c=W*(slot===1?.46:.36);if(w>c){w=c;h=w*(9/19.3)}}else{h=H*(slot===1?1:.84);w=h*PH}
-var cx=[W*.13,W*.5,W*.87][slot];return{l:Math.max(0,Math.min(W-w,cx-w/2)),t:(H-h)/2+(slot===1?0:H*.04),w:w,r:slot===0?-6:slot===2?6:0}}
+{k:'phone',panes:[['podcast','88% 42%']],cap:{s:'type',t:'most people get this wrong',y:74,p:3}},
+{k:'phone',panes:[['podcast','24% 40%']],cap:{s:'pod',t:'the one habit that made us money',y:76,p:3,box:1}}]}];
+var stage=$('#hs'),tabsEl=document.querySelector('.hx-tabs'),note=$('#hsnote'),DUR=7000;
+if(stage&&tabsEl){
+var timers=[],cur=0,t0=0;
+tabsEl.innerHTML=SL.map(function(s,i){return '<button type="button" role="tab" aria-selected="'+(i?'false':'true')+'"'+(i?'':' class="on"')+'>'+s.name+'<i></i></button>'}).join('');
+var tbs=tabsEl.querySelectorAll('button');tbs.forEach(function(b,i){b.addEventListener('click',function(){go(i)})});
+function vid(n,pos){return '<video src="'+M(n)+'.mp4" poster="'+M(n)+'.webp" autoplay muted loop playsinline preload="auto" style="object-position:'+pos+'"></video>'}
+/* Centre phone big and in front; the two others smaller, slightly behind, evenly spaced. */
+function place(k,W,H){var main=k===0,h=H*(main?.96:.7),w=h*(9/19.3);var cx=[W*.5,W*.15,W*.85][k];
+return{l:cx-w/2,t:(H-h)/2+(main?0:H*.05),w:w,z:main?3:2,r:k===1?-4:k===2?4:0}}
 function capTick(el,cap){var ws=cap.t.split(' '),i=0;function draw(){var st=Math.floor(i/cap.p)*cap.p,shown=ws.slice(st,st+cap.p);
 var line=shown.map(function(w,k){var c=k+st===i?'on':(k+st<i?'done':'later');return '<span class="w '+c+'">'+w+'</span>'}).join(' ');
-el.innerHTML=cap.box?'<span class="cb">'+line+'</span>':line;i=(i+1)%ws.length}draw();timers.push(setInterval(draw,cap.p>=4?330:400))}
-function build(){var W=devs.clientWidth,H=devs.clientHeight;if(!W)return;timers.forEach(clearInterval);timers=[];var s=SL[cur];
-devs.innerHTML=s.devs.map(function(d,k){var p=place(d.k,SLOT[k],W,H);var panes=d.panes.map(function(x){return '<div class="hs-pane">'+vid(x[0],x[1])+'</div>'}).join('');
-var ex=(d.live?'<span class="hs-live">LIVE</span>':'')+(d.chan?'<span class="hs-chan"><i></i>'+d.chan+'</span>':'')+'<div class="hs-cap c-'+d.cap.s+'" style="top:'+d.cap.y+'%"></div>';
+el.innerHTML=cap.box?'<span class="cb">'+line+'</span>':line;i=(i+1)%ws.length}draw();timers.push(setInterval(draw,400))}
+function build(){var W=stage.clientWidth,H=stage.clientHeight;if(!W)return;timers.forEach(clearInterval);timers=[];var s=SL[cur];
+stage.innerHTML=s.devs.map(function(d,k){var p=place(k,W,H);var panes=d.panes.map(function(x){return '<div class="hs-pane">'+vid(x[0],x[1])+'</div>'}).join('');
+var ex=(d.live?'<span class="hs-live">LIVE</span>':'')+'<div class="hs-cap c-'+d.cap.s+'" style="top:'+d.cap.y+'%"></div>';
 var inner=d.k==='square'?'<div class="hs-scr sqh"><div class="hs-back">'+vid(d.panes[0][0],d.panes[0][1])+'</div><div class="hs-sq">'+panes+ex+'</div></div>':'<div class="hs-scr">'+panes+ex+'</div>';
-return '<div class="hs-dev" style="left:'+p.l+'px;top:'+p.t+'px;width:'+p.w+'px;z-index:'+(SLOT[k]===1?3:2)+';animation-delay:'+(90+k*140)+'ms"><div style="transform:rotate('+p.r+'deg)"><div class="'+(d.k==='wide'?'hs-land':'hs-phone')+'">'+inner+'</div></div></div>'}).join('');
-devs.querySelectorAll('.hs-cap').forEach(function(el,k){capTick(el,s.devs[k].cap)})}
-function copyHtml(){var s=SL[cur];copy.innerHTML='<span class="hs-kick"><b>0'+(cur+1)+' / 03</b>'+s.name+' clipping</span><h2 class="hs-title">'+s.title[0]+'<em>'+s.title[1]+'</em>'+s.title[2]+'</h2><p class="hs-lead">'+s.sub+'</p><div class="hs-lays">'+s.lays.map(function(l,i){return '<span'+(i===lit?' class="lit"':'')+'><i></i>'+l+'</span>'}).join('')+'</div>'}
-function go(i){cur=i;lit=0;bgs.forEach(function(b,k){b.classList.toggle('on',k===i)});navs.forEach(function(b,k){b.classList.toggle('on',k===i)});copyHtml();build();t0=performance.now()}
-function frame(now){var k=Math.min(1,(now-t0)/DUR);bars.forEach(function(b,i){b.style.width=i<cur?'100%':i===cur?(k*100)+'%':'0%'});
-var l=Math.min(2,Math.floor(k*3));if(l!==lit){lit=l;stage.querySelectorAll('.hs-lays span').forEach(function(x,j){x.classList.toggle('lit',j===l)})}
-if(k>=1)go((cur+1)%SL.length);raf=requestAnimationFrame(frame)}
-var ro=new ResizeObserver(function(){build()});ro.observe(devs);go(0);raf=requestAnimationFrame(frame);
+return '<div class="hs-dev" style="left:'+p.l+'px;top:'+p.t+'px;width:'+p.w+'px;z-index:'+p.z+';animation-delay:'+(k*120)+'ms"><div style="transform:rotate('+p.r+'deg)"><div class="hs-phone">'+inner+'</div></div></div>'}).join('');
+stage.querySelectorAll('.hs-cap').forEach(function(el,k){capTick(el,s.devs[k].cap)})}
+function go(i){cur=i;tbs.forEach(function(b,k){b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i?'true':'false');b.querySelector('i').style.width='0'});note.textContent=SL[i].note;build();t0=performance.now()}
+function frame(now){var k=Math.min(1,(now-t0)/DUR);var bar=tbs[cur].querySelector('i');if(bar)bar.style.width=(k*100)+'%';if(k>=1)go((cur+1)%SL.length);requestAnimationFrame(frame)}
+var lastW=0;new ResizeObserver(function(){if(stage.clientWidth!==lastW){lastW=stage.clientWidth;build()}}).observe(stage);go(0);requestAnimationFrame(frame);
 }
 })();
 </script>
