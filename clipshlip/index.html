@@ -308,6 +308,36 @@ animation:qa 6s linear infinite;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0
 @media (max-width:980px){.hx{grid-template-columns:1fr;gap:40px;padding-top:40px}.hx-show{order:2}}
 @media (max-width:520px){.hx-dl{width:100%}.hx-tabs button{padding:8px 14px}}
 
+/* Pro pre-sale */
+.navpro{color:var(--lime)!important;font-weight:800}
+.hx-pro{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:8px 14px 8px 8px;border-radius:99px;background:rgba(212,255,58,.08);border:1px solid rgba(212,255,58,.35);color:var(--ink);text-decoration:none;font:600 14px Inter,sans-serif}
+.hx-pro b{font:800 12px Outfit,sans-serif;background:var(--lime);color:#0b0b0c;padding:3px 10px;border-radius:99px}
+.hx-pro:hover{border-color:var(--lime)}
+#pro{padding:84px 0 12px}
+.pro-box{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding:44px;border-radius:28px;background:linear-gradient(160deg,rgba(212,255,58,.09),rgba(20,21,23,.92) 45%);border:1px solid rgba(212,255,58,.3)}
+.pro-tag{display:inline-block;font:800 13px Outfit,sans-serif;background:var(--lime);color:#0b0b0c;padding:5px 12px;border-radius:99px}
+.pro-copy h2{margin:16px 0 12px;font-size:clamp(30px,4vw,44px);line-height:1.05}
+.pro-copy p{margin:0 0 18px;color:var(--sec);font-size:16px;line-height:1.6;max-width:54ch}
+.pro-list{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.pro-list li{display:flex;gap:10px;font-size:15px;color:var(--ink)}
+.pro-list li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);margin-top:8px;flex-shrink:0}
+.pro-plans{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.plan{display:flex;flex-direction:column;gap:6px;padding:24px 22px;border-radius:22px;background:rgba(9,9,10,.6);border:1px solid var(--line2);color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s}
+.plan:hover{border-color:var(--lime);transform:translateY(-3px)}
+.plan.best{border-color:var(--lime);box-shadow:0 20px 60px -28px rgba(212,255,58,.7)}
+.plan .nm{font:800 15px Outfit,sans-serif;color:var(--sec)}
+.plan.best .nm{color:var(--lime)}
+.plan .pr{display:flex;align-items:baseline;gap:10px}
+.plan .pr b{font:900 48px/1 Outfit,sans-serif;letter-spacing:-.03em}
+.plan .pr s{font:700 18px Outfit,sans-serif;color:var(--mut)}
+.plan .ot{font-size:13px;color:var(--mut)}
+.plan .sl{align-self:flex-start;margin:8px 0 12px;font:800 12px Outfit,sans-serif;color:var(--lime);background:rgba(212,255,58,.12);border:1px solid rgba(212,255,58,.35);padding:4px 10px;border-radius:99px}
+.plan .go{margin-top:auto;text-align:center;padding:12px;border-radius:14px;background:var(--lime);color:#0b0b0c;font:800 15px Inter,sans-serif}
+.plan:not(.best) .go{background:rgba(255,255,255,.08);color:var(--ink)}
+.pro-fine{grid-column:1/-1;margin:0;font-size:13px;color:var(--mut)}
+@media (max-width:980px){.pro-box{grid-template-columns:1fr;padding:28px}}
+@media (max-width:520px){.pro-plans{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -320,7 +350,7 @@ animation:qa 6s linear infinite;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0
 <span><b>Clip<span>Shlip</span></b><small>by Haris Ai</small></span>
 </a>
 <nav class="links" aria-label="Sections">
-<a href="#makes">What it makes</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#install">Install help</a><a href="#faq">FAQ</a>
+<a class="navpro" href="#pro">Pro pre-sale</a><a href="#makes">What it makes</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#install">Install help</a><a href="#faq">FAQ</a>
 </nav>
 <a class="btn pri" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span>Download free</span></a>
 </div>
@@ -336,6 +366,7 @@ animation:qa 6s linear infinite;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0
 <a class="hx-dl" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6l7.4-1v7H3V5.6zm0 12.8l7.4 1v-7H3v6zm8.2 1.1L21 21v-8.6h-9.8v7.1zm0-15V11.6H21V3l-9.8 1.5z"/></svg></span><span class="tx"><b>Download for Windows</b><small data-meta="win">Windows 10 and 11 · .EXE · 196 MB · v2.0.0</small></span></a>
 <div class="hx-alt"><span class="hx-soon">Mac: coming soon</span><a href="#install">Install help</a></div>
 </div>
+<a class="hx-pro" href="#pro"><b>Pro pre-sale</b>Founder price from $15, limited slots</a>
 <div class="hx-stats" aria-live="polite">
 <div class="hx-stat"><b id="dlnum">35,923</b><span>downloads</span></div>
 <div class="hx-prog"><div class="track" role="progressbar" aria-label="Downloads toward the next milestone" aria-valuemin="0" aria-valuemax="100" id="dlbar"><i></i></div><span id="dlnext">Next stop 40,000</span></div>
@@ -348,6 +379,29 @@ animation:qa 6s linear infinite;box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0
 <p class="hx-note" id="hsnote"></p>
 </div>
 </div>
+
+<section id="pro">
+<div class="wrap">
+<div class="pro-box">
+<div class="pro-copy">
+<span class="pro-tag">Pre-sale is open</span>
+<h2>ClipShlip <span class="lime">Pro</span> is coming. Lock the founder price.</h2>
+<p>ClipShlip 2.0 stays free. Pro is for creators who want more power, and one plan covers Windows, Mac and mobile.</p>
+<ul class="pro-list">
+<li>Cloud Boost for PCs without a strong graphics card</li>
+<li>Studio caption pack with premium animated styles</li>
+<li>Campaign mode for brand and clipping campaigns</li>
+<li>Pro editor to fine-tune every clip</li>
+</ul>
+</div>
+<div class="pro-plans">
+<a class="plan" href="https://theharisai.gumroad.com/l/clipshlip" target="_blank" rel="noopener"><span class="nm">Pro, 1 year</span><span class="pr"><b>$15</b><s>$40</s></span><span class="ot">One time, no auto renewal</span><span class="sl">Only 50 founder slots</span><span class="go">Get 1 year</span></a>
+<a class="plan best" href="https://theharisai.gumroad.com/l/clipshlip" target="_blank" rel="noopener"><span class="nm">Lifetime</span><span class="pr"><b>$40</b><s>$100</s></span><span class="ot">One time, every future update</span><span class="sl">Only 30 founder slots</span><span class="go">Get Lifetime</span></a>
+</div>
+<p class="pro-fine">Pro unlocks on launch day. Your founder price stays yours. When the slots are gone, it is gone.</p>
+</div>
+</div>
+</section>
 
 <section id="screens">
 <div class="wrap">
