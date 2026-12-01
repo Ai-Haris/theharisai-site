@@ -1,8 +1,9 @@
 {
-  "version": "2.0.3",
-  "date": "2026-11-25",
+  "version": "2.0.4",
+  "date": "2026-12-01",
   "headline": "OMNITUBE 2 is here: Omni Shorts, Channel Doctor and 7 app languages",
   "notes": [
+    "2.0.4 (Windows): Documentary 'From a topic' fixed, Omni Shorts scripts reach the length you pick, long videos join into one film by themselves, new 'Save finished videos to' folder and Open folder on every video, smoother app on laptops (no Setup Center flicker, new Reduce effects setting)",
     "2.0.3 (Windows): Omni Shorts installs its own FFmpeg and Node.js (fixes 'mix failed ... WinError 2'), repairs its own Python (fixes 'No module named pip'), no API credits used before setup is complete, Windows on ARM support, clear setup messages",
     "2.0.2: project tabs (Script, Voice, Look, Cast, Storyboard) work again, Documentary Studio look step fixed, full version shown (Windows and Mac)",
     "Omni Shorts (Pro): type a topic and get a finished Short drawn in code, in 8 styles (Tall Tale, Cutaway, Deep Dive, Night File, Build Site, Inside Out, Stick Story, Paper Atlas)",
@@ -16,14 +17,14 @@
     "New glass look, new menu (Omni Cinema and Omni Shorts), Settings and Pro pages with tabs, help popups",
     "Free for every OMNITUBE buyer, Pro and Lifetime: your key keeps working"
   ],
-  "installer_file": "OMNITUBE_Setup_2.0.3.exe",
-  "update_file": "OMNITUBE_update_2.0.3.zip",
-  "portable_file": "OMNITUBE_Portable_2.0.3.zip",
-  "update_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.3/OMNITUBE_update_2.0.3.zip",
-  "update_size": 51280772,
-  "update_sha256": "4dfee769a79de18d366dff7bfb9dddf38c4c96ec3883087f81fc63a7396efb45",
-  "installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.3/OMNITUBE_Setup_2.0.3.exe",
-  "installer_size": 57640173,
-  "portable_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.3/OMNITUBE_Portable_2.0.3.zip",
+  "installer_file": "OMNITUBE_Setup_2.0.4.exe",
+  "update_file": "OMNITUBE_update_2.0.4.zip",
+  "portable_file": "OMNITUBE_Portable_2.0.4.zip",
+  "update_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.4/OMNITUBE_update_2.0.4.zip",
+  "update_size": 51841007,
+  "update_sha256": "bdd44b755587710019bf34386f52e53d27b9079ee6ae3090a41f39e8647931e9",
+  "installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.4/OMNITUBE_Setup_2.0.4.exe",
+  "installer_size": 58096735,
+  "portable_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.4/OMNITUBE_Portable_2.0.4.zip",
   "mac_installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.2/OMNITUBE_Mac_2.0.2.dmg"
 }
