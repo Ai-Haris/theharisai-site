@@ -3,494 +3,326 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ClipShlip by Haris Ai · Long videos into short captioned clips, free</title>
-<meta name="description" content="Turn a podcast, lecture or interview into vertical clips with burned-in captions. Urdu, Hindi and Hinglish are first-class. Runs entirely on your computer. Free. Made by Haris Ai.">
-<link rel="canonical" href="https://theharisai.com/clipshlip/">
+<title>ClipShlip 2 by Haris Ai · Free AI clipping for gaming, IRL and podcasts</title>
+<meta name="description" content="ClipShlip turns long streams, vlogs and podcasts into short vertical clips with captions. A free AI on your own PC picks the best moments. Free for Windows.">
+<meta property="og:title" content="ClipShlip 2 by Haris Ai">
+<meta property="og:description" content="Your next viral clip is already in the stream. Free AI clipping on your own PC.">
+<meta property="og:image" content="https://theharisai.com/clipshlip/shots/home-gaming.webp">
 <meta property="og:url" content="https://theharisai.com/clipshlip/">
-<meta property="og:title" content="ClipShlip by Haris Ai">
-<meta property="og:description" content="Long videos into short captioned clips. On your machine. Free.">
-<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://theharisai.com/clipshlip/">
+<link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Noto+Nastaliq+Urdu:wght@700&family=Noto+Sans+Devanagari:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--black:#000;--coal:#0A0A0B;--slate:#141416;--edge:#212124;--edge2:#2c2c30;--lime:#C6F32F;--lime-dim:#8FB021;--white:#fff;--grey:#9B9B9F;--dim:#5E5E63;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--display:'Anton',Impact,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--wrap:1180px;--pad:clamp(20px,5vw,56px)}
+:root{--bg:#09090a;--card:#141517;--card2:#17181b;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.13);--ink:#f2f2f0;--sec:#b4b4ae;--mut:#85857f;--lime:#d4ff3a;--lime-ink:#0b0b0c;--warn:#ffb347}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--black);color:var(--white);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-::selection{background:var(--lime);color:#000}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
-.cell{width:20px;height:26px;border-radius:4px;position:relative;flex:0 0 auto;background:linear-gradient(180deg,#1b1b1d,#08080a);border:1.5px solid var(--lime);box-shadow:0 0 12px rgba(198,243,47,.35)}
-.cell::before,.cell::after{content:"";position:absolute;top:3px;bottom:3px;width:2px;background:repeating-linear-gradient(180deg,var(--lime) 0 2px,transparent 2px 5px)}
-.cell::before{left:2px}.cell::after{right:2px}
-.mono{font-family:var(--mono)}
+img,video{display:block;max-width:100%}
+.wrap{width:min(1180px,100% - 32px);margin:0 auto}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(60rem 36rem at 85% -10%,rgba(212,255,58,.10),transparent 70%),radial-gradient(40rem 30rem at -10% 40%,rgba(168,68,143,.08),transparent 70%)}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;letter-spacing:-.03em;margin:0}
+.lime{color:var(--lime)}
 /* nav */
-.top{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
-.top.scrolled{border-bottom-color:var(--edge)}
-.top .wrap{display:flex;align-items:center;gap:14px;height:66px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
-.wordmark{font-family:var(--display);font-size:20px;letter-spacing:.02em}
-.wordmark span{color:var(--lime)}
-.byline{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border-left:1px solid var(--edge);padding-left:11px}
-.links{display:flex;gap:4px;margin-left:auto}
-.links a{font-size:13.5px;color:var(--grey);text-decoration:none;padding:8px 12px;border-radius:8px;transition:color .15s,background .15s}
-.links a:hover{color:var(--white);background:var(--slate)}
-.navcta{display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:#080808;font-weight:700;font-size:13.5px;text-decoration:none;padding:10px 16px;border-radius:10px;transition:transform .15s,box-shadow .15s}
-.navcta:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(198,243,47,.3)}
-.navcta svg{width:15px;height:15px}
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(9,9,10,.72);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:34px;height:34px;flex-shrink:0}
+.brand b{font:800 19px Outfit,sans-serif;letter-spacing:-.02em}
+.brand b span{font-weight:400}
+.brand small{display:block;font-size:11px;color:var(--mut);line-height:1;margin-top:2px}
+.links{display:flex;gap:4px;padding:5px;border-radius:99px;background:rgba(20,21,23,.8);border:1px solid var(--line)}
+.links a{padding:7px 14px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:600;color:var(--sec)}
+.links a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:99px;padding:11px 20px;font:800 14px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.pri{background:var(--lime);color:var(--lime-ink);box-shadow:0 10px 30px -12px rgba(212,255,58,.6)}
+.btn.pri:hover{filter:brightness(1.06)}
+.btn svg{width:17px;height:17px}
 /* hero */
-.hero{position:relative;text-align:center;padding:clamp(56px,9vw,112px) 0 40px}
-.hero::before{content:"";position:absolute;inset:-120px 0 0;z-index:-1;pointer-events:none;background:radial-gradient(50% 42% at 50% 30%,rgba(198,243,47,.13),transparent 70%)}
-.grid-bg{position:absolute;inset:0;z-index:-2;pointer-events:none;background-image:linear-gradient(var(--edge) 1px,transparent 1px),linear-gradient(90deg,var(--edge) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(60% 55% at 50% 30%,#000 10%,transparent 75%);opacity:.45}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);border:1px solid rgba(198,243,47,.3);background:rgba(198,243,47,.05);border-radius:100px;padding:7px 15px;margin-bottom:28px;flex-wrap:wrap;justify-content:center;max-width:100%}
-.eyebrow i{font-style:normal;color:var(--dim)}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(198,243,47,.55);animation:pulse 2.4s ease-out infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(198,243,47,0)}100%{box-shadow:0 0 0 0 rgba(198,243,47,0)}}
-h1{font-family:var(--display);font-weight:400;margin:0 auto 24px;font-size:clamp(50px,9vw,118px);line-height:.92;letter-spacing:-.005em}
-h1 em{font-style:normal;color:var(--lime);text-shadow:0 0 40px rgba(198,243,47,.35)}
-.lead{font-size:clamp(16px,1.7vw,19px);line-height:1.6;color:var(--grey);max-width:58ch;margin:0 auto}
-.lead strong{color:var(--white);font-weight:600}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;max-width:720px;margin:38px auto 0;background:var(--edge);border:1px solid var(--edge);border-radius:14px;overflow:hidden}
-.stats div{background:var(--coal);padding:16px 10px}
-.stats b{display:block;font-family:var(--display);font-weight:400;font-size:28px;color:var(--lime);line-height:1}
-.stats span{display:block;margin-top:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
-</style>
-<style>
-/* download panel */
-.dlpanel{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px;max-width:940px;margin:44px auto 0;text-align:left}
-.plat{position:relative;display:flex;flex-direction:column;gap:14px;padding:22px 22px 20px;border-radius:18px;background:var(--coal);border:1px solid var(--edge);text-decoration:none;color:var(--white);overflow:hidden;transition:transform .18s ease,border-color .18s,box-shadow .18s}
-.plat:hover{transform:translateY(-3px);border-color:var(--lime-dim);box-shadow:0 18px 40px rgba(0,0,0,.6)}
-.plat .ph{display:flex;align-items:center;gap:12px}
-.plat .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--slate);border:1px solid var(--edge2);flex:0 0 auto}
-.plat .ico svg{width:22px;height:22px}
-.plat .nm{font-weight:800;font-size:17px;letter-spacing:-.01em}
-.plat .os{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--grey);margin-top:3px;text-transform:uppercase}
-.plat .go{display:flex;align-items:center;justify-content:space-between;gap:10px;white-space:nowrap;padding:12px 14px;border-radius:11px;background:var(--slate);border:1px solid var(--edge2);font-weight:700;font-size:14px}
-.plat .meta{font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--grey);margin-top:auto}
-.plat .go small{font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.04em;color:var(--grey)}
-.plat .go svg{width:17px;height:17px;flex:0 0 auto}
-.plat.win{background:linear-gradient(160deg,rgba(198,243,47,.14),rgba(198,243,47,.03) 55%),var(--coal);border-color:rgba(198,243,47,.45)}
-.plat.win .ico{background:var(--lime);border-color:var(--lime);color:#080808}
-.plat.win .go{background:var(--lime);border-color:var(--lime);color:#080808;box-shadow:0 8px 26px rgba(198,243,47,.25)}
-.plat.win .meta{color:#c9d99a}
-.plat.win:hover{border-color:var(--lime);box-shadow:0 18px 44px rgba(198,243,47,.18)}
-.plat::after{content:"";position:absolute;top:0;left:-130%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-18deg);pointer-events:none}
-.plat:hover::after{animation:sheen .8s ease}
-@keyframes sheen{to{left:150%}}
-.plat:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
-.plat.off{cursor:not-allowed;opacity:.62;filter:grayscale(.4)}
-.plat.off:hover{transform:none;border-color:var(--edge);box-shadow:none}
-.plat.off:hover::after{animation:none}
-.plat.off .go{justify-content:center;color:var(--grey);font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
-.tag{position:absolute;top:16px;right:16px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border-radius:100px;border:1px solid var(--edge2);color:var(--grey);background:var(--black)}
-.plat.win .tag{color:#080808;background:var(--lime);border-color:var(--lime)}
-.counter{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 22px;margin:22px auto 0;font-size:14px;color:var(--grey)}
-.counter .num{display:inline-flex;align-items:center;gap:10px}
-.counter b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--white);letter-spacing:.01em;font-variant-numeric:tabular-nums}
-.counter a{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--grey);text-underline-offset:3px}
-.counter a:hover{color:var(--lime)}
+.hero{padding:72px 0 28px;text-align:center}
+.badge{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;padding:6px 14px 6px 8px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--sec)}
+.badge b{background:var(--lime);color:var(--lime-ink);padding:2px 9px;border-radius:99px;font:800 12px Outfit,sans-serif}
+.hero h1{font-weight:900;font-size:clamp(40px,6.6vw,84px);line-height:.98;letter-spacing:-.045em;margin:22px auto 18px;max-width:14ch}
+.hero p.lead{max-width:62ch;margin:0 auto;color:var(--sec);font-size:18px}
+.dl{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:34px auto 0}
+.plat{display:flex;align-items:center;gap:14px;min-width:300px;padding:14px 16px 14px 18px;border-radius:20px;text-decoration:none;text-align:left;border:1px solid var(--line2);background:var(--card)}
+.plat .ic{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:rgba(255,255,255,.06)}
+.plat .ic svg{width:22px;height:22px}
+.plat .tx{display:flex;flex-direction:column;flex:1;line-height:1.25}
+.plat .tx b{font-size:16px}
+.plat .tx small{font-size:12.5px;color:var(--mut)}
+.plat .go{font-weight:800;font-size:14px}
+.plat.win{background:var(--lime);color:var(--lime-ink);border-color:var(--lime);box-shadow:0 18px 50px -20px rgba(212,255,58,.65)}
+.plat.win .ic{background:rgba(0,0,0,.1)}
+.plat.win .tx small{color:rgba(11,11,12,.68)}
+.plat.win:hover{transform:translateY(-1px)}
+.plat.off{opacity:.75;cursor:default}
+.plat.off .go{font-size:12px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.08);color:var(--sec)}
+.count{max-width:620px;margin:26px auto 0}
+.count .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:var(--sec)}
+.count .row b{font:900 26px Outfit,sans-serif;color:var(--ink);letter-spacing:-.02em}
+.track{height:10px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden;margin-top:10px;border:1px solid var(--line)}
+.track i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#9ccf1a,var(--lime));box-shadow:0 0 18px rgba(212,255,58,.55);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.count .help{margin-top:12px;font-size:13px;color:var(--mut)}
+.count .help a{color:var(--sec)}
+/* app window */
+.app{margin:56px auto 0;border-radius:18px;overflow:hidden;border:1px solid var(--line2);background:#0c0c0d;box-shadow:0 60px 120px -50px #000,0 0 120px -50px rgba(212,255,58,.35)}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#111214;border-bottom:1px solid var(--line);font-size:12px;font-weight:700;color:var(--sec)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#2a2b2e}
+.bar span{margin-left:8px}
+.app img{width:100%;height:auto;aspect-ratio:1600/860}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.tabs button{font:700 14px Inter,sans-serif;color:var(--sec);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:9px 16px;border-radius:99px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--lime);color:var(--lime-ink);border-color:var(--lime)}
+.tabcap{text-align:center;color:var(--mut);font-size:14px;margin:12px auto 0;max-width:60ch;min-height:1.6em}
 /* sections */
-section{position:relative}
-.sec{padding:clamp(64px,9vw,112px) 0}
-.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin:0 0 14px}
-.h2{font-family:var(--display);font-weight:400;font-size:clamp(34px,5vw,58px);line-height:1;margin:0 0 16px;letter-spacing:.005em}
-.h2 em{font-style:normal;color:var(--lime)}
-.intro{color:var(--grey);font-size:16px;line-height:1.6;max-width:56ch;margin:0 0 36px}
-/* showcase */
-.show{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:center}
-.stage{display:flex;justify-content:center;position:relative}
-.stage::before{content:"";position:absolute;inset:8% 6%;background:radial-gradient(closest-side,rgba(198,243,47,.14),transparent);filter:blur(10px);z-index:-1}
-.phone{position:relative;width:min(290px,78vw);aspect-ratio:9.32/19.5;border-radius:46px;padding:9px;background:linear-gradient(150deg,#3a3d42,#17181b 32%,#0b0c0e 62%,#26282c);box-shadow:0 0 0 1.5px #050505,0 34px 80px rgba(0,0,0,.8);animation:float 7s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
-.screen{position:absolute;inset:9px;border-radius:38px;overflow:hidden;background:#08080A}
-.scene{position:absolute;inset:0;background:radial-gradient(56% 40% at 50% 33%,rgba(116,166,255,.22),transparent 66%),radial-gradient(46% 36% at 74% 64%,rgba(255,176,104,.13),transparent 64%),linear-gradient(168deg,#0d1420,#15191f 46%,#1b1610)}
-.silhouette{position:absolute;left:50%;top:34%;transform:translateX(-50%);width:38%;aspect-ratio:1/1.1;border-radius:50% 50% 46% 46%;background:rgba(0,0,0,.5)}
-.shoulders{position:absolute;bottom:0;left:12%;right:12%;height:44%;border-radius:52% 52% 0 0;background:rgba(0,0,0,.55)}
-.vig{position:absolute;inset:0;background:radial-gradient(118% 88% at 50% 40%,transparent 48%,rgba(0,0,0,.72) 100%)}
-.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:33%;height:27px;border-radius:18px;background:#000;z-index:4}
-.mark{position:absolute;right:8%;bottom:11%;z-index:3;font-family:var(--mono);font-size:8.5px;letter-spacing:.08em;color:rgba(255,255,255,.5)}
-.capwrap{position:absolute;left:7%;right:7%;bottom:26%;z-index:3;text-align:center}
-.cap{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:.26em .3em;line-height:1.14;transition:opacity .3s}
-.w{display:inline-block;opacity:0;transform:translateY(9px) scale(.86);text-shadow:-2px 0 #000,2px 0 #000,0 -2px #000,0 2px #000,0 .05em .1em rgba(0,0,0,.75)}
-.w.on{animation:pop .34s cubic-bezier(.2,1.5,.42,1) forwards}
-@keyframes pop{to{opacity:1;transform:none}}
-.w.key{color:var(--lime)}
-.cap.latin .w{font-family:var(--display);font-size:min(30px,7.6vw);text-transform:uppercase}
-.cap.nastaliq{direction:rtl}
-.cap.nastaliq .w{font-family:'Noto Nastaliq Urdu',serif;font-size:min(23px,5.9vw);font-weight:700;line-height:1.9}
-.cap.deva .w{font-family:'Noto Sans Devanagari',sans-serif;font-weight:700;font-size:min(25px,6.4vw)}
-.scripts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
-.script{display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px 18px;border-radius:14px;background:var(--coal);border:1px solid var(--edge);color:var(--white);font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
-.script:hover{border-color:var(--edge2)}
-.script b{font-size:15px}
-.script span{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
-.script.on{border-color:var(--lime);background:linear-gradient(160deg,rgba(198,243,47,.1),transparent 70%),var(--coal)}
-.script.on span{color:var(--lime)}
-.script:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
-</style>
-<style>
-.strip{border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);background:var(--coal);overflow:hidden;padding:15px 0}
-.marquee{display:flex;gap:56px;width:max-content;animation:slide 34s linear infinite}
-.marquee span{font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
-.marquee span b{color:var(--lime-dim);font-weight:500}
-@keyframes slide{to{transform:translateX(-50%)}}
-/* features bento */
-.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.card{background:var(--coal);border:1px solid var(--edge);border-radius:18px;padding:26px 24px;transition:border-color .2s,transform .2s}
-.card:hover{border-color:var(--edge2);transform:translateY(-2px)}
-.card .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:rgba(198,243,47,.08);border:1px solid rgba(198,243,47,.25);color:var(--lime);margin-bottom:18px}
-.card .ic svg{width:20px;height:20px}
-.card h3{font-size:17px;margin:0 0 8px;letter-spacing:-.01em}
-.card p{margin:0;font-size:14px;line-height:1.6;color:var(--grey)}
-.card.wide{grid-column:span 2;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(150deg,rgba(198,243,47,.09),transparent 55%),var(--coal)}
-.card.full{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:center}.card.full .ic{margin:0;grid-row:span 2}
-.urdu{font-family:'Noto Nastaliq Urdu',serif;direction:rtl;font-size:clamp(22px,3vw,32px);line-height:2;color:var(--white);margin-top:14px}
-.urdu em{font-style:normal;color:var(--lime)}
-/* what's new */
-.fix{border:1px solid var(--edge);border-left:3px solid var(--lime);border-radius:16px;background:var(--coal);padding:26px 28px;margin:0 0 16px}
-.fix h3{font-size:19px;margin:0 0 10px;letter-spacing:-.01em}
-.fix p{margin:0 0 10px;font-size:14px;line-height:1.65;color:var(--grey)}
-.fix b{color:var(--white)}
-.nums{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
-.nums span{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--grey);border:1px solid var(--edge2);border-radius:8px;padding:7px 11px;background:var(--black)}
-.nums b{color:var(--lime)}
-.newgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--edge);border:1px solid var(--edge);border-radius:16px;overflow:hidden}
-.new{background:var(--coal);padding:22px 22px 24px}
-.new h4{font-size:15px;margin:0 0 8px;letter-spacing:-.01em}
-.new p{margin:0;font-size:13.5px;line-height:1.6;color:var(--grey)}
-.new p b{color:var(--white);font-weight:600}
-.was{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:10px;letter-spacing:.05em;color:var(--dim);border:1px solid var(--edge);border-radius:6px;padding:3px 7px}
+section{padding:96px 0 0}
+.head{max-width:720px;margin:0 auto 40px;text-align:center}
+.head h2{font-weight:900;font-size:clamp(32px,4.4vw,52px);line-height:1.02}
+.head p{color:var(--sec);margin:14px 0 0;font-size:17px}
+/* phones */
+.formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fmt{border-radius:26px;padding:26px 22px 24px;background:linear-gradient(180deg,var(--card2),#101113);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.phone{width:200px;aspect-ratio:9/19.3;border-radius:34px;padding:7px;background:#050505;box-shadow:0 0 0 1.5px #34343a,0 0 0 5px #0c0c0d,0 30px 60px -24px #000,0 0 60px -22px rgba(212,255,58,.35);position:relative}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:27px}
+.phone .cap{position:absolute;left:10%;right:10%;bottom:22%;font:900 17px/1.05 Outfit,sans-serif;text-transform:uppercase;text-shadow:0 3px 0 #000,0 0 14px rgba(0,0,0,.6)}
+.phone .cap em{font-style:normal;color:var(--lime)}
+.fmt h3{font-size:24px;font-weight:800}
+.fmt p{margin:0;color:var(--sec);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.chips span{font-size:12px;font-weight:700;color:var(--sec);padding:5px 10px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+/* features */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{padding:26px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.card .ic{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:rgba(212,255,58,.12);color:var(--lime);margin-bottom:16px}
+.card .ic svg{width:22px;height:22px}
+.card h3{font-size:20px;font-weight:800;margin-bottom:8px}
+.card p{margin:0;color:var(--sec);font-size:15px}
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
-.step{position:relative;padding:24px 22px;border-radius:16px;background:var(--coal);border:1px solid var(--edge)}
-.step .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;font-family:var(--mono);font-size:12px;font-weight:700;color:#080808;background:var(--lime);margin-bottom:16px;box-shadow:0 0 0 6px rgba(198,243,47,.1)}
-.step h3{font-size:16px;margin:0 0 8px}
-.step p{margin:0;font-size:13.5px;line-height:1.6;color:var(--grey)}
-/* install */
-.inst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.inst .card h3{display:flex;align-items:center;gap:10px}
-.inst ol{margin:10px 0 0;padding-left:18px;color:var(--grey);font-size:14px;line-height:1.75}
-.inst ol b{color:var(--white);font-weight:600}
-.code{display:flex;align-items:center;gap:10px;margin-top:12px;background:var(--black);border:1px solid var(--edge2);border-radius:10px;padding:10px 10px 10px 14px}
-.code code{flex:1;font-family:var(--mono);font-size:12px;color:var(--lime);overflow-x:auto;white-space:nowrap}
-.copy{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--white);background:var(--slate);border:1px solid var(--edge2);border-radius:7px;padding:7px 10px;cursor:pointer}
-.copy:hover{border-color:var(--lime);color:var(--lime)}
-/* final cta */
-.final{text-align:center;border:1px solid rgba(198,243,47,.3);border-radius:24px;padding:clamp(40px,6vw,72px) 24px;background:radial-gradient(70% 90% at 50% 0%,rgba(198,243,47,.14),transparent 70%),var(--coal)}
-.final .h2{margin-bottom:12px}
-.final p{color:var(--grey);margin:0 auto 28px;max-width:46ch;line-height:1.6}
-.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:14.5px;padding:14px 22px;border-radius:12px;border:1px solid var(--edge2);background:var(--slate);color:var(--white);transition:transform .15s,box-shadow .15s,border-color .15s}
-.btn:hover{transform:translateY(-2px);border-color:var(--lime-dim)}
-.btn svg{width:18px;height:18px}
-.btn.pri{background:var(--lime);border-color:var(--lime);color:#080808;box-shadow:0 8px 26px rgba(198,243,47,.25)}
-.btn.pri:hover{box-shadow:0 12px 34px rgba(198,243,47,.38)}
-.btn:focus-visible,.navcta:focus-visible,.links a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
-/* footer */
-footer{border-top:1px solid var(--edge);margin-top:clamp(64px,9vw,112px)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;padding-top:30px;padding-bottom:40px}
-.made{display:flex;align-items:center;gap:11px;font-size:14px;color:var(--grey)}
-.made b{color:var(--white)}
-.made a{color:var(--lime);text-decoration:none;font-weight:600}
-.legal{font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.04em;line-height:1.8}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-.reveal.in{opacity:1;transform:none}
-@media (max-width:980px){.links{display:none}.navcta{margin-left:auto}.dlpanel{grid-template-columns:1fr;max-width:520px}.show{grid-template-columns:1fr}.bento,.newgrid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
-@media (max-width:640px){.byline{display:none}.stats{grid-template-columns:1fr 1fr}.bento,.newgrid,.steps,.inst,.scripts{grid-template-columns:1fr}.card.wide{grid-column:auto}.card.full{grid-template-columns:1fr}.card.full .ic{margin-bottom:18px;grid-row:auto}.navcta span{display:none}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.w{opacity:1;transform:none}.reveal{opacity:1;transform:none}}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{padding:26px;border-radius:22px;border:1px solid var(--line);background:var(--card)}
+.step .n{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:var(--lime);color:var(--lime-ink);font:900 15px Outfit,sans-serif;margin-bottom:14px}
+.step h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.step p{margin:0;color:var(--sec);font-size:15px}
+/* specs */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.box{padding:28px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.box h3{font-size:22px;font-weight:800;margin-bottom:14px}
+.box ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.box ul li{display:flex;gap:10px;color:var(--sec);font-size:15px}
+.box ul li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);margin-top:9px;flex-shrink:0}
+.box li b{color:var(--ink);font-weight:600}
+.box ol{margin:0;padding-left:20px;color:var(--sec);display:flex;flex-direction:column;gap:8px}
+.box ol b{color:var(--ink)}
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+details{border-radius:18px;background:var(--card);border:1px solid var(--line);padding:0 22px}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:700;font-size:16px;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--lime);font:800 22px Outfit,sans-serif;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 18px;color:var(--sec);font-size:15px}
+/* final */
+.final{margin:96px 0 0;padding:64px 24px;border-radius:32px;text-align:center;background:radial-gradient(40rem 20rem at 50% 0%,rgba(212,255,58,.14),transparent 70%),var(--card);border:1px solid var(--line2)}
+.final h2{font-weight:900;font-size:clamp(30px,4.6vw,54px);line-height:1.02;max-width:18ch;margin:0 auto}
+.final p{color:var(--sec);margin:14px auto 0;max-width:52ch}
+footer{padding:56px 0 40px;color:var(--mut);font-size:13.5px;text-align:center}
+footer a{color:var(--sec)}
+footer p{margin:6px 0}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+@media (max-width:900px){.links{display:none}.formats,.grid,.steps,.two{grid-template-columns:1fr}.phone{width:180px}.hero{padding-top:48px}}
+@media (max-width:520px){.plat{min-width:0;width:100%}.nav .btn span{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track i{transition:none}}
 </style>
 </head>
 <body>
-<nav class="top" id="top">
-  <div class="wrap">
-    <a class="brand" href="#"><span class="cell"></span><span class="wordmark">CLIP<span>SHLIP</span></span></a>
-    <span class="byline">by Haris Ai</span>
-    <div class="links">
-      <a href="#features">Features</a>
-      <a href="#captions">Captions</a>
-      <a href="#whatsnew">What's new</a>
-      <a href="#how">How it works</a>
-      <a href="#install">Install help</a>
-    </div>
-    <a class="navcta" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download free</span></a>
-  </div>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="nav">
+<div class="wrap">
+<a class="brand" href="#top" aria-label="ClipShlip home">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#111"/><polygon points="19.2,13.2 48.8,30 19.2,30" fill="#d4ff3a"/><polygon points="22.4,34.4 52,34.4 22.4,51.2" fill="#d4ff3a"/></svg>
+<span><b>Clip<span>Shlip</span></b><small>by Haris Ai</small></span>
+</a>
+<nav class="links" aria-label="Sections">
+<a href="#makes">What it makes</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#install">Install help</a><a href="#faq">FAQ</a>
 </nav>
-
-<header class="hero" id="download">
-  <div class="grid-bg"></div>
-  <div class="wrap">
-    <span class="eyebrow"><span class="dot"></span><span id="verbadge">v1.4.0</span> <i>/</i> Free <i>/</i> Runs on your machine</span>
-    <h1>Long videos in.<br>Short clips <em>out.</em></h1>
-    <p class="lead">Point it at a podcast, lecture or interview. ClipShlip finds the moments worth cutting, reframes them to 9:16 and burns in captions in the style you pick. <strong>Urdu, Hindi and Hinglish are first-class.</strong></p>
-
-    <div class="stats">
-      <div><b>74</b><span>Caption styles</span></div>
-      <div><b>15</b><span>Languages</span></div>
-      <div><b>0</b><span>Uploads</span></div>
-      <div><b>0</b><span>Accounts or keys</span></div>
-    </div>
-
-    <div class="dlpanel">
-      <a class="plat win" data-dl="win" download href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v1.4.0/ClipShlip-Setup-1.4.0-Windows.exe">
-        <span class="tag">Recommended</span>
-        <span class="ph"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6l7.4-1v7.1H3zM11.5 4.4L21 3v8.7h-9.5zM3 12.8h7.4v7.1L3 18.5zM11.5 12.8H21V21l-9.5-1.3z"/></svg></span>
-          <span><span class="nm">Windows</span><span class="os">Windows 10 and 11</span></span></span>
-        <span class="meta" data-meta="win">.EXE · 185 MB · v1.4.0</span><span class="go"><span>Download for Windows</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
-      </a>
-      <a class="plat" data-dl="mac" download href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v1.3.0/ClipShlip-1.3.0-arm64-mac.zip">
-        <span class="tag">Apple Silicon</span>
-        <span class="ph"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg></span>
-          <span><span class="nm">macOS</span><span class="os">M1 and later</span></span></span>
-        <span class="meta" data-meta="mac">.ZIP · 158 MB · v1.3.0</span><span class="go"><span>Download for Mac</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span>
-      </a>
-      <div class="plat off" aria-disabled="true" title="Mobile is coming soon">
-        <span class="tag">Coming soon</span>
-        <span class="ph"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 1h10a2 2 0 012 2v18a2 2 0 01-2 2H7a2 2 0 01-2-2V3a2 2 0 012-2zm0 3v15h10V4H7zm5 16.2a.9.9 0 100 1.8.9.9 0 000-1.8z"/></svg></span>
-          <span><span class="nm">Mobile</span><span class="os">iPhone and Android</span></span></span>
-        <span class="meta">Being built now</span><span class="go">Coming soon</span>
-      </div>
-    </div>
-
-    <div class="counter">
-      <span class="num"><span class="dot"></span><b id="dlcount">0</b> downloads so far</span>
-      <a href="#install">Windows or Mac blocked it? Install help</a>
-    </div>
-  </div>
+<a class="btn pri" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span>Download free</span></a>
+</div>
 </header>
 
-<div class="strip"><div class="marquee" id="mq"></div></div>
+<main id="top">
+<div class="wrap hero">
+<span class="badge"><b id="ver">v2.0.0</b> Free · Runs on your own PC · No account</span>
+<h1>Your next <span class="lime">viral clip</span> is already in the stream.</h1>
+<p class="lead">ClipShlip turns long gaming streams, IRL vlogs and podcasts into short vertical clips with captions. A free AI on your own PC picks the moments worth posting, frames them and captions them.</p>
 
-<section class="sec" id="features">
-  <div class="wrap">
-    <p class="kicker reveal">Features</p>
-    <h2 class="h2 reveal">One podcast. <em>A week of clips.</em></h2>
-    <p class="intro reveal">Everything a clipper does by hand, done on your own computer. No uploads, no account, no per-minute fees.</p>
-    <div class="bento">
-      <div class="card wide reveal">
-        <div>
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div>
-          <h3>Urdu, Hindi and Hinglish are first-class</h3>
-          <p>Captions in Latin, Roman Urdu, Nastaliq or Devanagari, word by word and in sync. Not an afterthought bolted onto an English tool.</p>
-        </div>
-        <div class="urdu">یہ بات <em>سمجھ</em> آئی</div>
-      </div>
-      <div class="card reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></div>
-        <h3>Finds the moments</h3>
-        <p>Scores every part of the video and tells you why each clip made the cut.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M3 8v8M21 8v8"/></svg></div>
-        <h3>Follows the speaker</h3>
-        <p>Reframes to 9:16, 4:5 or 1:1 and tracks whoever is talking, without the seasick camera.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 18h16M8 12h8"/></svg></div>
-        <h3>74 caption styles</h3>
-        <p>Word-by-word animation, highlight colours and placement, previewed before you export.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div>
-        <h3>Your brand on every clip</h3>
-        <p>Your own watermark, an end card and background music that ducks under the voice.</p>
-      </div>
-      <div class="card full reveal">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
-        <h3>Private by design</h3>
-        <p>Transcription and rendering happen on your machine. Your video never leaves it.</p>
-      </div>
-    </div>
-  </div>
+<div class="dl">
+<a class="plat win" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6l7.4-1v7H3V5.6zm0 12.8l7.4 1v-7H3v6zm8.2 1.1L21 21v-8.6h-9.8v7.1zm0-15V11.6H21V3l-9.8 1.5z"/></svg></span>
+<span class="tx"><b>Download for Windows</b><small data-meta="win">Windows 10 and 11 · .EXE · 196 MB · v2.0.0</small></span>
+<span class="go">Free</span>
+</a>
+<div class="plat off" aria-disabled="true" title="ClipShlip 2 for Mac is coming soon">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6s1.8-.8 3.3-.8 2 .8 3.3.8 2.2-1.3 3-2.5c1-1.4 1.3-2.7 1.4-2.8-.1 0-2.7-1-2.7-4.3zM14 5.3c.7-.8 1.2-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.5 2.9-1.3z"/></svg></span>
+<span class="tx"><b>ClipShlip for Mac</b><small>Apple Silicon, M1 and later</small></span>
+<span class="go">Coming soon</span>
+</div>
+</div>
+
+<div class="count" aria-live="polite">
+<div class="row"><span><b id="dlnum">35,923</b> downloads so far</span><span id="dlnext">Next stop 40,000</span></div>
+<div class="track" role="progressbar" aria-label="Downloads toward the next milestone" aria-valuemin="0" aria-valuemax="100" id="dlbar"><i></i></div>
+<p class="help">Windows says "protected your PC"? That is normal for new apps. <a href="#install">Here is the one click that fixes it</a>.</p>
+</div>
+
+<div class="app">
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>ClipShlip</span></div>
+<img id="shot" src="shots/home-gaming.webp" width="1600" height="860" alt="ClipShlip Home screen: paste a link or drop a video on the left, continue a project on the right, and examples of gaming clips below">
+</div>
+<div class="tabs" role="tablist" aria-label="App screens">
+<button role="tab" aria-selected="true" data-shot="home-gaming" data-cap="Paste a link or drop a long video. Your projects wait on the right, one click to pick up where you left off.">Home</button>
+<button role="tab" aria-selected="false" data-shot="first" data-cap="IRL: keep the wide street shot with subtitles, or follow the face in 9:16.">IRL layouts</button>
+<button role="tab" aria-selected="false" data-shot="home-podcast" data-cap="Podcasts: two hosts stacked, or follow whoever is talking, with boxed captions.">Podcast layouts</button>
+<button role="tab" aria-selected="false" data-shot="settings" data-cap="First-time setup picks the right speech model for your PC and installs the rest in one go.">Setup</button>
+</div>
+<p class="tabcap" id="tabcap">Paste a link or drop a long video. Your projects wait on the right, one click to pick up where you left off.</p>
+</div>
+
+<section id="makes">
+<div class="wrap">
+<div class="head"><h2>Made for how clippers post.</h2><p>Pick what you are clipping. ClipShlip sets the framing and the captions for it.</p></div>
+<div class="formats">
+<article class="fmt">
+<div class="phone"><video src="media/battle-royale.mp4" poster="media/battle-royale.webp" autoplay muted loop playsinline preload="metadata" aria-label="Example gaming clip"></video><span class="cap">Clutch <em>one</em> versus four</span></div>
+<h3>Gaming</h3><p>Webcam and gameplay stacked the way streamers post them, with loud captions on every big moment.</p>
+<div class="chips"><span>Cam on top</span><span>Cam at bottom</span><span>Gameplay 16:9</span></div>
+</article>
+<article class="fmt">
+<div class="phone"><video src="media/irl-street.mp4" poster="media/irl-street.webp" autoplay muted loop playsinline preload="metadata" aria-label="Example IRL clip"></video><span class="cap">You have to <em>try</em> this</span></div>
+<h3>IRL</h3><p>Follows the face as people move, or keeps the wide shot with clean subtitles. 9:16 or square.</p>
+<div class="chips"><span>Follow face 9:16</span><span>Square 1:1</span><span>Wide 16:9</span></div>
+</article>
+<article class="fmt">
+<div class="phone"><video src="media/podcast.mp4" poster="media/podcast.webp" autoplay muted loop playsinline preload="metadata" aria-label="Example podcast clip"></video><span class="cap">This <em>changed</em> everything</span></div>
+<h3>Podcast</h3><p>Two hosts stacked for the back and forth, or follow the speaker, with boxed captions people can read.</p>
+<div class="chips"><span>Two stacked</span><span>Follow speaker</span><span>Boxed subtitles</span></div>
+</article>
+</div>
+</div>
 </section>
 
-<section class="sec" id="captions" style="padding-top:0">
-  <div class="wrap show">
-    <div class="stage reveal">
-      <div class="phone"><div class="screen">
-        <div class="scene"><span class="silhouette"></span><span class="shoulders"></span></div>
-        <div class="vig"></div><div class="island"></div>
-        <div class="capwrap"><div class="cap latin" id="cap"></div></div>
-        <div class="mark">@theharis.ai</div>
-      </div></div>
-    </div>
-    <div>
-      <p class="kicker reveal">Captions</p>
-      <h2 class="h2 reveal">Captions in <em>your</em> script.</h2>
-      <p class="intro reveal">The same clip, captioned four ways. Pick one to see it on the phone.</p>
-      <div class="scripts reveal" id="scripts">
-        <button class="script on" type="button" data-i="0"><b>English</b><span>Latin</span></button>
-        <button class="script" type="button" data-i="1"><b>Roman Urdu</b><span>Latin, Hinglish</span></button>
-        <button class="script" type="button" data-i="2"><b>Urdu</b><span>Nastaliq</span></button>
-        <button class="script" type="button" data-i="3"><b>Hindi</b><span>Devanagari</span></button>
-      </div>
-    </div>
-  </div>
+<section id="features">
+<div class="wrap">
+<div class="head"><h2>The best moments, not random cuts.</h2><p>Everything a clipper does by hand, done on your own computer.</p></div>
+<div class="grid">
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span><h3>An AI judge on your PC</h3><p>A free local AI reads every moment and keeps the ones that work on their own and make people want the full video. It tells you why it picked each one.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><h3>Framed for vertical</h3><p>Webcam over gameplay, the face kept in the middle, the camera on whoever is talking. Export 9:16, 1:1 or 16:9 in full 1080p.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg></span><h3>Captions that pop</h3><p>Over 70 animated caption styles, word by word, in English, Urdu, Hindi and Hinglish. Change a word or a colour and see it on the phone right away.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span><h3>Fix any clip after</h3><p>Face a little off, a caption wrong? Open that one clip, move the framing or fix the words, and it renders again with your outro and music.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12l-6-6v4H4v4h12v4z"/></svg></span><h3>Ready to post</h3><p>Every clip gets a title, description and hashtags written into the file. Quick Upload opens YouTube with everything ready to paste.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></span><h3>Fast and private</h3><p>Speech, AI and rendering run on your own PC, with NVIDIA graphics card speed-ups. Your video never leaves your computer. No account, no key.</p></div>
+</div>
+</div>
 </section>
 
-<section class="sec" id="whatsnew" style="padding-top:0">
-  <div class="wrap">
-    <p class="kicker reveal">What's new in 1.4</p>
-    <h2 class="h2 reveal">Everything 1.3 <em>could not do.</em></h2>
-    <div class="fix reveal">
-      <h3>Your captions were running late, and you could not have known</h3>
-      <p>The app measured caption lengths wrongly whenever two overlapped. Every overlap was counted twice, so each caption after it landed late, and the error grew as the clip went on.</p>
-      <p>Across <b>141 caption tracks</b> from ordinary runs, <b>35 drifted by more than one frame</b> and the worst ended <b>9.9 seconds behind the audio</b>. All 141 now land on time. <b>Clips exported with 1.3 have it baked in</b>, so re-export them in 1.4.</p>
-      <div class="nums"><span>more than a frame late <b>35/141 → 0/141</b></span><span>worst drift <b>9.9s → 0.0s</b></span></div>
-    </div>
-    <div class="newgrid reveal">
-      <div class="new"><h4>Change where a clip starts and ends</h4><p>Drag the two handles under the timeline. The clip is re-cut and re-captioned in about twenty seconds, with your end card, watermark and music back on.</p><span class="was">1.3: boundaries were final</span></div>
-      <div class="new"><h4>Take a word out of the middle</h4><p>Tick words in the transcript and remove them. The audio goes with them, for a stumble, a repeat or a name you would rather not broadcast.</p><span class="was">1.3: nothing could be removed</span></div>
-      <div class="new"><h4>Fix a misheard name once</h4><p>Correct a word and it changes everywhere in the project at once, after telling you how many it found.</p><span class="was">1.3: once per clip, every clip</span></div>
-      <div class="new"><h4>Nudge the captions</h4><p>Move every caption up to half a second either way while the preview redraws against the speech.</p><span class="was">1.3: nothing you could do</span></div>
-      <div class="new"><h4>Turn captions off</h4><p>Burn them in or none at all. With none, your end card, watermark and music are still added.</p><span class="was">1.3: every clip got captions</span></div>
-      <div class="new"><h4>Export a clean copy</h4><p>A <b>Captions: OFF</b> button beside Export gives you the clip with nothing drawn on it.</p><span class="was">1.3: only the captioned one</span></div>
-      <div class="new"><h4>Choose the cover frame</h4><p>Scrub to any frame and use it as the poster, or save it as a PNG thumbnail.</p><span class="was">1.3: always 20% into the clip</span></div>
-      <div class="new"><h4>Short clips stay your cut</h4><p>"Upload short clips" now captions your edit without trimming it. An 18.8s clip stays 18.8s.</p><span class="was">1.3: it trimmed anyway</span></div>
-      <div class="new"><h4>Post copy leaves with the clip</h4><p>Every export writes a .txt with title, captions per platform, hashtags and call to action, and Urdu and Hindi open correctly in Notepad.</p><span class="was">1.3: trapped in the app</span></div>
-      <div class="new"><h4>No speech model? You hear it first</h4><p>The app now says so before the run, instead of after minutes of extracting audio.</p><span class="was">1.3: you found out after the wait</span></div>
-      <div class="new"><h4>The editor fits on the screen</h4><p>The trim handles and the Export button are always reachable, with a scrollbar where it was missing.</p><span class="was">1.3: Export ran off the window</span></div>
-      <div class="new"><h4>Roman Urdu reads better</h4><p><b>majhe</b>, <b>mire</b>, <b>chka</b> and <b>bn</b> now come out as <b>mujhe</b>, <b>mere</b>, <b>chuka</b> and <b>ban</b>.</p><span class="was">1.3: you fixed them by hand</span></div>
-    </div>
-  </div>
+<section id="how">
+<div class="wrap">
+<div class="head"><h2>One long video in. Clips out.</h2><p>No editing skills needed.</p></div>
+<div class="steps">
+<div class="step"><span class="n">1</span><h3>Add a video</h3><p>Paste a YouTube, Twitch or Kick link, or drop a file from your PC. Works with 1000+ sites.</p></div>
+<div class="step"><span class="n">2</span><h3>Pick the look</h3><p>Choose Gaming, IRL or Podcast, the layout, clip length and caption style. The phone preview shows it live.</p></div>
+<div class="step"><span class="n">3</span><h3>Get your clips</h3><p>ClipShlip finds the best moments, frames and captions them, and shows the time left while it works.</p></div>
+</div>
+</div>
 </section>
 
-<section class="sec" id="how" style="padding-top:0">
-  <div class="wrap">
-    <p class="kicker reveal">How it works</p>
-    <h2 class="h2 reveal">Press Generate. <em>That is it.</em></h2>
-    <div class="steps">
-      <div class="step reveal"><span class="n">01</span><h3>It listens</h3><p>Speech is transcribed on your own machine. Nothing leaves the computer.</p></div>
-      <div class="step reveal"><span class="n">02</span><h3>It picks</h3><p>Finds the moments worth cutting and tells you why it scored each one.</p></div>
-      <div class="step reveal"><span class="n">03</span><h3>It reframes</h3><p>Follows whoever is speaking and crops to vertical, smoothly.</p></div>
-      <div class="step reveal"><span class="n">04</span><h3>It captions</h3><p>Word-by-word captions in Latin, Nastaliq or Devanagari, burned into the frame.</p></div>
-    </div>
-  </div>
+<section id="install">
+<div class="wrap">
+<div class="head"><h2>Blocked on first open? Normal.</h2><p>ClipShlip is not code-signed yet, so Windows warns about it like every new app. One step fixes it.</p></div>
+<div class="two">
+<div class="box"><h3>Install on Windows</h3><ol>
+<li>Run <b>ClipShlip-Setup-2.0.0-Windows.exe</b>.</li>
+<li>If you see "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>If your antivirus stops it, allow the file. New unsigned apps get flagged by mistake.</li>
+<li>Open ClipShlip. First-time setup picks the speech model for your PC and installs it.</li>
+</ol></div>
+<div class="box"><h3>What your PC needs</h3><ul>
+<li><span><b>Windows 10 or 11</b>, 64-bit</span></li>
+<li><span><b>8 GB RAM</b> minimum, 16 GB or more recommended</span></li>
+<li><span><b>NVIDIA graphics card</b> recommended. It also runs on the processor, just slower</span></li>
+<li><span><b>About 3 GB free</b> for the app and one speech model</span></li>
+<li><span>Optional: <b>Ollama</b> (free) for the AI judge. Setup links to it</span></li>
+</ul></div>
+</div>
+</div>
 </section>
 
-<section class="sec" id="install" style="padding-top:0">
-  <div class="wrap">
-    <p class="kicker reveal">Install help</p>
-    <h2 class="h2 reveal">Blocked on first open? <em>Normal.</em></h2>
-    <p class="intro reveal">ClipShlip is not code-signed yet, so Windows and macOS warn about every new app like it. One step fixes it.</p>
-    <div class="inst">
-      <div class="card reveal">
-        <h3>Windows</h3>
-        <ol><li>Run the installer.</li><li>If you see "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</li><li>If your antivirus blocks it, allow the file. It is a false positive for new unsigned apps.</li></ol>
-      </div>
-      <div class="card reveal">
-        <h3>macOS</h3>
-        <ol><li>Unzip and drag ClipShlip to <b>Applications</b>.</li><li>If it says the app is "damaged", that message is wrong. Paste this in Terminal once, then open it:</li></ol>
-        <div class="code"><code id="xattr">xattr -cr /Applications/ClipShlip.app</code><button class="copy" type="button" data-copy="xattr">Copy</button></div>
-      </div>
-    </div>
-  </div>
+<section id="faq">
+<div class="wrap">
+<div class="head"><h2>Questions</h2></div>
+<div class="faq">
+<details><summary>Is ClipShlip really free?</summary><p>Yes. The Windows app is free, with no account, no API key and no watermark you did not choose. A Pro version with extra features comes later; the free app keeps working.</p></details>
+<details><summary>Does my video get uploaded anywhere?</summary><p>No. Speech to text, the AI judge and rendering all run on your own PC. Your video stays on your computer.</p></details>
+<details><summary>Can it clip a live stream while it is live?</summary><p>Live clipping arrives in the next update. A stream that has ended works today: paste its link as a video.</p></details>
+<details><summary>Do I need a graphics card?</summary><p>No, but it is much faster with one. On an NVIDIA RTX card a 5 minute video is usually done in 3 to 6 minutes.</p></details>
+<details><summary>I have ClipShlip 1.4. How do I get 2.0?</summary><p>Download 2.0 from this page and run the installer. ClipShlip 1.4 does not update itself to 2.0, because 2.0 is a new app.</p></details>
+<details><summary>When is the Mac version coming?</summary><p>ClipShlip 2 for Mac is being built now. It will appear on this page as soon as it is ready.</p></details>
+</div>
+</div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="final reveal">
-      <h2 class="h2">Your next ten clips are <em>inside your last podcast.</em></h2>
-      <p>Free, no account, no watermark you did not choose. Download it and let it find them.</p>
-      <div class="btns">
-        <a class="btn pri" data-dl="win" download href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v1.4.0/ClipShlip-Setup-1.4.0-Windows.exe"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6l7.4-1v7.1H3zM11.5 4.4L21 3v8.7h-9.5zM3 12.8h7.4v7.1L3 18.5zM11.5 12.8H21V21l-9.5-1.3z"/></svg>Download for Windows</a>
-        <a class="btn" data-dl="mac" download href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v1.3.0/ClipShlip-1.3.0-arm64-mac.zip"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg>Download for Mac</a>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="wrap">
+<div class="final">
+<h2>Your next ten clips are inside your last stream.</h2>
+<p>Free for Windows. Download it and let it find them.</p>
+<div class="dl" style="margin-top:28px">
+<a class="plat win" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe">
+<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.6l7.4-1v7H3V5.6zm0 12.8l7.4 1v-7H3v6zm8.2 1.1L21 21v-8.6h-9.8v7.1zm0-15V11.6H21V3l-9.8 1.5z"/></svg></span>
+<span class="tx"><b>Download for Windows</b><small data-meta="win">Windows 10 and 11 · .EXE · 196 MB · v2.0.0</small></span>
+<span class="go">Free</span>
+</a>
+<div class="plat off" aria-disabled="true"><span class="tx"><b>Mac</b><small>Apple Silicon</small></span><span class="go">Coming soon</span></div>
+</div>
+</div>
+</div>
+</main>
 
 <footer>
-  <div class="wrap">
-    <span class="made"><span class="cell" style="width:16px;height:21px"></span>Made by <b>Haris Ai</b> · <a href="https://instagram.com/theharis.ai" target="_blank" rel="noopener">@theharis.ai</a> · <a href="https://theharisai.com/">theharisai.com</a></span>
-    <span class="legal">Free to use, including commercially. No redistribution, rebranding or resale.<br>Bundles FFmpeg and whisper.cpp under their own licences.</span>
-  </div>
+<div class="wrap">
+<p>Made by <a href="https://theharisai.com">Haris Ai</a> · <a href="https://theharisai.com/omnitube/">OMNITUBE</a> · <a href="https://www.instagram.com/theharis.ai">@theharis.ai</a></p>
+<p>Free to use, including commercially. No redistribution, rebranding or resale. Bundles FFmpeg and whisper.cpp under their own licences.</p>
+</div>
 </footer>
 
 <script>
 (function(){
-  "use strict";
-  var REPO='Ai-Haris/ClipShlip-Releases';
-  var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
-
-  /* nav border on scroll */
-  var top=$('#top');
-  var onScroll=function(){top.classList.toggle('scrolled',window.scrollY>8)};
-  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-
-  /* reveal on scroll */
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
-    $$('.reveal').forEach(function(el){io.observe(el)});
-  } else $$('.reveal').forEach(function(el){el.classList.add('in')});
-
-  /* marquee */
-  var items=['Local transcription','Nastaliq captions','Roman Urdu','Speaker tracking','9:16 · 4:5 · 1:1','Word-by-word animation','Music with ducking','Your own watermark','No account','Free'];
-  var html='';for(var r=0;r<2;r++)items.forEach(function(t){html+='<span><b>/</b> '+t+'</span>'});
-  $('#mq').innerHTML=html;
-
-  /* caption demo, synced with the script picker */
-  var LINES=[
-    {cls:'latin',words:[['this',0],['changed',1],['everything',0]]},
-    {cls:'latin',words:[['mujhe',0],['yeh',0],['samajh',1],['aaya',0]]},
-    {cls:'nastaliq',words:[['یہ',0],['بات',1],['سمجھ',0],['آئی',0]]},
-    {cls:'deva',words:[['मुझे',0],['यह',0],['समझ',1],['आया',0]]}
-  ];
-  var cap=$('#cap'),btns=$$('.script'),i=0,timers=[];
-  var clear=function(){timers.forEach(clearTimeout);timers=[]};
-  var mark=function(){btns.forEach(function(b,n){b.classList.toggle('on',n===i);b.setAttribute('aria-pressed',n===i?'true':'false')})};
-  function play(){
-    clear();mark();
-    var line=LINES[i];cap.className='cap '+line.cls;cap.innerHTML='';cap.style.opacity='1';
-    line.words.forEach(function(p,n){var el=document.createElement('span');el.className='w'+(p[1]?' key':'');el.textContent=p[0];cap.appendChild(el);timers.push(setTimeout(function(){el.classList.add('on')},150+n*210))});
-    timers.push(setTimeout(function(){cap.style.opacity='0';timers.push(setTimeout(function(){i=(i+1)%LINES.length;play()},320))},1700+line.words.length*210));
-  }
-  btns.forEach(function(b){b.addEventListener('click',function(){i=+b.getAttribute('data-i');play()})});
-  play();
-
-  /* copy button */
-  $$('.copy').forEach(function(b){b.addEventListener('click',function(){
-    var t=document.getElementById(b.getAttribute('data-copy')).textContent;
-    var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)};
-    if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,function(){});
-  })});
-
-  /* download counter: total installer downloads across every release */
-  var countEl=$('#dlcount');
-  var show=function(n){
-    n=Math.max(0,n|0);var start=null,dur=1200;
-    var step=function(ts){if(!start)start=ts;var p=Math.min(1,(ts-start)/dur),v=Math.round(n*(1-Math.pow(1-p,3)));countEl.textContent=v.toLocaleString('en-US');if(p<1)requestAnimationFrame(step)};
-    requestAnimationFrame(step);
-  };
-  var cached=null;
-  try{cached=JSON.parse(localStorage.getItem('cs_dl')||'null')}catch(e){}
-  if(cached&&Date.now()-cached.t<9e5){show(cached.n)}
-  else{
-    fetch('https://api.github.com/repos/'+REPO+'/releases?per_page=100')
-      .then(function(r){if(!r.ok)throw 0;return r.json()})
-      .then(function(rels){
-        var n=rels.reduce(function(a,rel){return a+(rel.assets||[]).reduce(function(m,x){return m+(/\.(exe|zip|dmg)$/i.test(x.name)?(x.download_count||0):0)},0)},0);
-        try{localStorage.setItem('cs_dl',JSON.stringify({t:Date.now(),n:n}))}catch(e){}
-        show(n);
-      })
-      .catch(function(){countEl.textContent='0'});
-  }
-
-  /* point the buttons at the newest release (the markup is the fallback, never downgraded) */
-  var num=function(t){var m=/(\d+)\.(\d+)\.(\d+)/.exec(t||'');return m?(+m[1])*1e6+(+m[2])*1e3+(+m[3]):-1};
-  var mb=function(b){return Math.round(b/1048576)+' MB'};
-  fetch('https://api.github.com/repos/'+REPO+'/releases/latest',{headers:{Accept:'application/vnd.github+json'}})
-    .then(function(r){if(!r.ok)throw 0;return r.json()})
-    .then(function(rel){
-      var tag=rel.tag_name||'',assets=rel.assets||[];
-      var cur=$('[data-dl="win"]');
-      if(num(tag)<num(cur&&cur.getAttribute('href')))return;
-      var find=function(re){for(var k=0;k<assets.length;k++)if(re.test(assets[k].name))return assets[k];return null};
-      var win=find(/Windows\.exe$/i),mac=find(/mac\.zip$/i);
-      if(win){$$('[data-dl="win"]').forEach(function(a){a.href=win.browser_download_url});var m=$('[data-meta="win"]');if(m)m.textContent='.EXE · '+mb(win.size)+' · '+tag;var vb=$('#verbadge');if(vb)vb.textContent=tag}
-      if(mac){$$('[data-dl="mac"]').forEach(function(a){a.href=mac.browser_download_url});var mm=$('[data-meta="mac"]');if(mm)mm.textContent='.ZIP · '+mb(mac.size)+' · '+tag}
-    })
-    .catch(function(){});
+var REPO='Ai-Haris/ClipShlip-Releases',FLOOR=35923,KEY='cs_dl2';
+function $(s){return document.querySelector(s)}function $$(s){return document.querySelectorAll(s)}
+function fmt(n){return n.toLocaleString('en-US')}
+function show(n){n=Math.max(FLOOR,n|0);$('#dlnum').textContent=fmt(n);
+var step=10000,lo=Math.floor(n/step)*step,hi=lo+step,p=Math.round((n-lo)/step*100);
+$('#dlnext').textContent='Next stop '+fmt(hi);var b=$('#dlbar');b.setAttribute('aria-valuenow',p);b.querySelector('i').style.width=Math.max(3,p)+'%'}
+var API='https://lmahtkrmcrszlqqdqssn.supabase.co/functions/v1/cs-dl-count';
+var cached=null;try{cached=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+show(cached&&cached.n||FLOOR);
+function keep(n){if(cached&&cached.n>n)n=cached.n;cached={t:Date.now(),n:n};try{localStorage.setItem(KEY,JSON.stringify(cached))}catch(e){}show(n)}
+/* One server number for everyone (Supabase cs-dl-count), so no visitor hits GitHub's rate limit. */
+fetch(API,{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.total)keep(d.total)}).catch(function(){});
+/* Newest Windows installer from the latest release, so the buttons follow new versions. */
+fetch('https://api.github.com/repos/'+REPO+'/releases/latest',{headers:{Accept:'application/vnd.github+json'}}).then(function(r){return r.ok?r.json():null}).then(function(rel){
+if(!rel||!/^v?2\./.test(rel.tag_name||''))return;var a=(rel.assets||[]).find(function(x){return /Windows\.exe$/i.test(x.name)});if(!a)return;
+$$('[data-dl="win"]').forEach(function(el){el.href=a.browser_download_url});
+var v=rel.tag_name.replace(/^v/,'');$('#ver').textContent='v'+v;
+$$('[data-meta="win"]').forEach(function(el){el.textContent='Windows 10 and 11 · .EXE · '+Math.round(a.size/1048576)+' MB · v'+v})}).catch(function(){});
+/* A download click counts at once, for everyone (max 1 per visitor per minute on the server). */
+$$('[data-dl="win"]').forEach(function(el){el.addEventListener('click',function(){
+fetch(API+'?click=win',{method:'POST',keepalive:true}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.total)keep(d.total)}).catch(function(){})})});
+/* Screen tabs */
+var tabs=$$('.tabs button');tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected','false')});t.setAttribute('aria-selected','true');
+$('#shot').src='shots/'+t.dataset.shot+'.webp';$('#tabcap').textContent=t.dataset.cap})});
 })();
 </script>
 </body>
