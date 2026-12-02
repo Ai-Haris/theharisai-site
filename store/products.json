@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-02",
+  "products": [
+    {
+      "id": "omnitube",
+      "name": "OMNITUBE",
+      "tagline": "Type a topic. Get a finished YouTube video.",
+      "status": "paid",
+      "price": 20,
+      "lifetime_price": 99,
+      "platforms": ["Windows", "macOS"],
+      "hero_image": "/omnitube/assets/shots/o2make.webp",
+      "demo_video": "",
+      "page_url": "/omnitube/",
+      "gumroad_url": "https://theharisai.gumroad.com/l/omnitube-pro",
+      "features": [
+        "Free: script, voice, captions, music and edit",
+        "Pro adds Omni Shorts, cloud AI models and publishing",
+        "Pro $20 once, Lifetime $99 once, no subscription"
+      ],
+      "category": "video",
+      "badge": "Windows + Mac"
+    },
+    {
+      "id": "clipshlip",
+      "name": "ClipShlip",
+      "tagline": "Long streams and podcasts into captioned vertical clips.",
+      "status": "free",
+      "price": 0,
+      "lifetime_price": null,
+      "platforms": ["Windows"],
+      "hero_image": "/clipshlip/media/streamer.webp",
+      "demo_video": "/clipshlip/media/streamer.mp4",
+      "page_url": "/clipshlip/",
+      "gumroad_url": "",
+      "features": [
+        "Free, no credits, no watermark",
+        "Gaming, IRL and podcast clips",
+        "Pro coming soon"
+      ],
+      "category": "clipping",
+      "badge": "Free"
+    },
+    {
+      "id": "omnishorts",
+      "name": "Omni Shorts",
+      "tagline": "A Claude skill that turns a topic into a faceless Short.",
+      "status": "free",
+      "price": 0,
+      "lifetime_price": null,
+      "platforms": ["Claude skill"],
+      "hero_image": "/omnishorts/img/deep-dive.webp",
+      "demo_video": "",
+      "page_url": "/omnishorts/",
+      "gumroad_url": "",
+      "features": [
+        "8 ready styles",
+        "Free local voice and word-synced captions",
+        "No API keys, $0 per Short"
+      ],
+      "category": "video",
+      "badge": "Free"
+    },
+    {
+      "id": "motion-styles",
+      "name": "Motion Styles",
+      "tagline": "10 code-drawn motion graphics styles for your videos.",
+      "status": "free",
+      "price": 0,
+      "lifetime_price": null,
+      "platforms": ["Claude"],
+      "hero_image": "/styles/thumbs/06-orbit-title.jpg",
+      "demo_video": "/styles/loops/06-orbit-title.mp4",
+      "page_url": "/styles/",
+      "gumroad_url": "",
+      "features": [
+        "10 styles in 1080p 60fps",
+        "Voiceover and facecam options",
+        "Free for your own videos"
+      ],
+      "category": "video",
+      "badge": "Free"
+    }
+  ]
+}
