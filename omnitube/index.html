@@ -629,6 +629,36 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
 .store .st b{font-size:18.5px;font-weight:800;letter-spacing:-.2px}
 .btn.store:not(.primary){background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
 .btn.store:not(.primary):hover{border-color:rgba(255,255,255,.32)}
+
+/* reviews + free vs pro (2 Dec) */
+.rv-mini{display:inline-flex;align-items:center;gap:8px;margin:6px 0 0;font-size:14px;font-weight:700;color:var(--muted)}
+.rv-mini:hover{color:var(--text)}
+.rv-st{display:inline-flex;gap:2px;color:#f5b83d}
+.rv-st svg{width:16px;height:16px;fill:currentColor}
+.rv-sum{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px}
+.rv-sum b{font-size:34px;font-weight:800;line-height:1}
+.rv-sum>span:last-child{color:var(--muted);font-size:15px}
+.rv-g{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:16px;margin-top:30px;align-items:start}
+.rv{padding:26px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(160deg,var(--glass2),var(--glass) 60%);margin:0}
+.rv blockquote{margin:14px 0 18px;font-size:17px;line-height:1.6;color:var(--text)}
+.rv figcaption{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+.rv figcaption i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--a),var(--a2))}
+.rv figcaption b{display:block;color:var(--text);font-size:15px}
+.rv-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.rv-cta span{color:var(--faint);font-size:14px}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:30px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--glass)}
+.cmp th,.cmp td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--glass2)}
+.cmp th:not(:first-child),.cmp td:not(:first-child){text-align:center;width:130px}
+.cmp td:last-child,.cmp th:last-child{background:rgba(255,45,64,.07)}
+.cmp-y{color:var(--ok);font-weight:800;font-size:18px}
+.cmp-n{color:var(--faint);font-size:18px}
+.cmp tr.cmp-p td{font-weight:800;font-size:17px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.pick div{padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:var(--glass);font-size:15px;color:var(--muted)}
+.pick b{display:block;color:var(--text);font-size:16px;margin-bottom:4px}
+@media(max-width:860px){.rv-g,.pick{grid-template-columns:1fr}.cmp th,.cmp td{padding:12px 12px;font-size:14px}.cmp th:not(:first-child),.cmp td:not(:first-child){width:70px}}
 </style>
 </head>
 <body>
@@ -636,7 +666,7 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
 <a class="ticker" href="#deals" aria-label="OMNITUBE offers"><div class="tk-track"><span><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span><span aria-hidden="true"><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span></div></a>
 <header><div class="wrap nav">
   <a class="brand" href="#"><img src="assets/app_icon.png" alt=""><span class="word">OMNI<b>TUBE</b></span><span class="by">by Haris Ai</span></a>
-  <nav><a href="#shorts">Omni Shorts</a><a href="#features">Features</a><a href="#pro">Pro</a><a href="#whatsnew">What's new</a><a href="#faq">FAQ</a></nav>
+  <nav><a href="#shorts">Omni Shorts</a><a href="#features">Features</a><a href="#pro">Pro</a><a href="#reviews">Reviews</a><a href="#whatsnew">What's new</a><a href="#faq">FAQ</a></nav>
   <a class="btn primary dl" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.4/OMNITUBE_Setup_2.0.4.exe">Download</a>
 </div></header>
 
@@ -709,6 +739,7 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
 
   <div class="why7">
     <h2>Why creators pay for Pro</h2>
+    <a class="rv-mini" href="#reviews"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><span>5.0 from buyers &middot; Read reviews</span></a>
     <div class="why7-g">
       <div><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>No graphics card needed</b><p>The free version needs an NVIDIA RTX card. Pro makes everything in the cloud, so it runs on any laptop.</p></div>
       <div><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><b>The top AI models in one app</b><p>Kling, Veo 3.1 and Seedance video, Nano Banana and FLUX pictures, ElevenLabs voices.</p></div>
@@ -848,10 +879,51 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
   <p class="sub" style="margin-top:22px">Every screen is explained inside the app: click <b>How to use</b>. Prefer a video? <a href="https://youtu.be/CJLX3ZMIdFQ" target="_blank" rel="noopener">Watch the full tutorial on YouTube</a>.</p>
 </div></section>
 
+<section id="reviews"><div class="wrap">
+  <div class="kicker">Reviews</div>
+  <h2>What buyers say</h2>
+  <div class="rv-sum"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><b>5.0</b><span>Every buyer review on Gumroad is 5 stars.</span></div>
+  <div class="rv-g">
+    <figure class="rv"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>
+      <blockquote>&ldquo;It has completely exceeded my expectations. It has saved me hours of manual work and significantly boosted my productivity. Whenever I had a question or needed guidance getting started, the response was super quick, polite, and genuinely helpful. If you're on the fence about getting OmniTube Pro, don't hesitate.&rdquo;</blockquote>
+      <figcaption><i>N</i><span><b>Noman A.</b>OMNITUBE Pro buyer</span></figcaption>
+    </figure>
+    <figure class="rv"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>
+      <blockquote>&ldquo;It's an amazing product. Easy to install and easy to use. With all the settings, languages, and preferences, it is good even for non-English speaking users.&rdquo;</blockquote>
+      <figcaption><i>D</i><span><b>David T.</b>OMNITUBE Lifetime buyer</span></figcaption>
+    </figure>
+    <figure class="rv"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>
+      <blockquote>&ldquo;Very good and saves time and money.&rdquo;</blockquote>
+      <figcaption><i>G</i><span><b>Gabriel K. A.</b>YouTube creator, OMNITUBE Pro buyer</span></figcaption>
+    </figure>
+  </div>
+  <div class="rv-cta"><a class="btn primary big" href="#pricing">See Pro plans</a><span>Reviews from verified buyers on Gumroad.</span></div>
+</div></section>
+
 <section id="pro"><div class="wrap">
   <div class="kicker">OMNITUBE Pro</div>
   <h2>Same app, more power</h2>
   <p class="sub">Pro is the same OMNITUBE, made in the cloud on your own API keys, so it runs on any laptop. You pay the AI providers directly (usually $0.50 to $2 per video), nothing extra to us. Free stays free, with no watermark and no limits.</p>
+  <table class="cmp">
+    <thead><tr><th>What you get</th><th>Free</th><th>Pro</th></tr></thead>
+    <tbody>
+      <tr><td>Full videos: script, voice, captions, music and edit</td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Works without an NVIDIA card, on any laptop or Mac</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Top cloud models: Kling, Veo 3.1, Seedance, Nano Banana, ElevenLabs</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Omni Shorts: 8 styles, Batch Builder, upload kit</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Documentary Studio and Timeline editor</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Publish to YouTube, TikTok and Instagram from the app</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Make videos from Claude Desktop</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Premiere Pro and CapCut export, 4K, your own watermark</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Priority support on WhatsApp</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr class="cmp-p"><td>Price</td><td>$0</td><td>$20 once</td></tr>
+    </tbody>
+  </table>
+  <div class="pick">
+    <div><b>No RTX card, or on a Mac?</b>Pro is the only way to make AI pictures and clips. Everything runs in the cloud.</div>
+    <div><b>Posting Shorts every day?</b>Type a topic, get the finished Short with titles and tags, then publish from the app.</div>
+    <div><b>Tired of monthly fees?</b>Most AI video apps cost $20 to $50 a month. Pro is paid once. You pay AI providers only for what you make.</div>
+  </div>
   <div class="pricing" id="pricing">
     <div class="plan">
       <h3>Free</h3>
