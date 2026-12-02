@@ -659,14 +659,32 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
 .pick div{padding:18px 20px;border-radius:18px;border:1px solid var(--line);background:var(--glass);font-size:15px;color:var(--muted)}
 .pick b{display:block;color:var(--text);font-size:16px;margin-bottom:4px}
 @media(max-width:860px){.rv-g,.pick{grid-template-columns:1fr}.cmp th,.cmp td{padding:12px 12px;font-size:14px}.cmp th:not(:first-child),.cmp td:not(:first-child){width:70px}}
+
+/* made with omnitube (2 Dec) */
+.mw-how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.mw-how div{position:relative;padding:18px 20px 18px 62px;border-radius:18px;border:1px solid var(--line);background:var(--glass)}
+.mw-how i{position:absolute;left:18px;top:18px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--a),var(--a2))}
+.mw-how b{display:block;font-size:16px}
+.mw-how span{color:var(--muted);font-size:14.5px}
+.mw-g{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:26px}
+.mw{margin:0}
+.mw-ph{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;border:1px solid var(--line2);background:#000;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.mw-ph video{display:block;width:100%;height:100%;object-fit:cover}
+.mw-sty{position:absolute;top:10px;left:10px;padding:4px 9px;border-radius:999px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.18);font-size:11.5px;font-weight:800;pointer-events:none}
+.mw figcaption{margin-top:10px;font-size:13.5px;line-height:1.35}
+.mw figcaption b{display:block;color:var(--text);font-size:14px;margin-bottom:3px}
+.mw figcaption a{color:var(--muted)}
+.mw figcaption a:hover{color:var(--text)}
+@media(max-width:1060px){.mw-g{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){.mw-how{grid-template-columns:1fr}.mw-g{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
 <div class="glow"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
-<a class="ticker" href="#deals" aria-label="OMNITUBE offers"><div class="tk-track"><span><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span><span aria-hidden="true"><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">50% OFF</span>OMNITUBE Pro <s>$40</s> <b>$20</b> one time</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span></div></a>
+<a class="ticker" href="#pricing" aria-label="OMNITUBE offers"><div class="tk-track"><span><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span><span aria-hidden="true"><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i offer-on">Lifetime <s>$99</s> <b>$50</b> &middot; only 5 spots &middot; ends in <span class="cd">today</span></span><span class="tk-sep offer-on">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span></div></a>
 <header><div class="wrap nav">
   <a class="brand" href="#"><img src="assets/app_icon.png" alt=""><span class="word">OMNI<b>TUBE</b></span><span class="by">by Haris Ai</span></a>
-  <nav><a href="#shorts">Omni Shorts</a><a href="#features">Features</a><a href="#pro">Pro</a><a href="#reviews">Reviews</a><a href="#whatsnew">What's new</a><a href="#faq">FAQ</a></nav>
+  <nav><a href="#made">Examples</a><a href="#shorts">Omni Shorts</a><a href="#features">Features</a><a href="#pro">Pro</a><a href="#reviews">Reviews</a><a href="#whatsnew">What's new</a><a href="#faq">FAQ</a></nav>
   <a class="btn primary dl" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.4/OMNITUBE_Setup_2.0.4.exe">Download</a>
 </div></header>
 
@@ -676,26 +694,13 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
     <div class="h9-l">
       <span id="relnote" hidden></span>
       <div class="dlc" id="dlc"><span class="dot"></span><b class="dln" data-v="0">0</b><span class="lbl">downloads and counting</span><span class="os"><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.2H3zM11.5 4.3 21 3v8.6h-9.5zM3 12.4h7.5v7.2L3 18.5zM11.5 12.4H21V21l-9.5-1.3z"/></svg><svg viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg></span></div>
-      <h1>A whole video team.<br>One app.</h1>
-      <p class="lead">Script, footage, voice, captions, music, color and publishing. Type a topic, OMNITUBE does the rest, and you press upload.</p>
-      <div class="sale">
-        <div class="sale-top"><span class="sale-badge offer-on">50% OFF TODAY</span><span class="sale-badge offer-off" hidden>OMNITUBE Pro</span>
-          <span class="sale-cd offer-on">Ends in <i><span class="t-h">00</span><small>h</small></i><i><span class="t-m">00</span><small>m</small></i><i><span class="t-s">00</span><small>s</small></i></span></div>
-        <a class="sale-row hot offer-on" href="https://theharisai.gumroad.com/l/omnitube-pro/5LIFE50" target="_blank" rel="noopener">
-          <div class="sr-l"><b>Lifetime</b><span>Pay once, use forever. Windows and Mac, every update.</span><em>Only 5 spots at $50</em></div>
-          <div class="sr-p"><s>$99</s><b>$50</b></div><span class="sr-btn">Get Lifetime</span></a>
-        <a class="sale-row offer-off" hidden href="https://theharisai.gumroad.com/l/omnitube-pro" target="_blank" rel="noopener">
-          <div class="sr-l"><b>Lifetime</b><span>Pay once, use forever. Windows and Mac, every update.</span></div>
-          <div class="sr-p"><b>$99</b></div><span class="sr-btn">Get Lifetime</span></a>
-        <a class="sale-row" href="https://theharisai.gumroad.com/l/omnitube-pro" target="_blank" rel="noopener">
-          <div class="sr-l"><b>Pro</b><span>One PC, Windows or Mac. Runs on any laptop.</span></div>
-          <div class="sr-p"><s>$40</s><b>$20</b></div><span class="sr-btn ghost">Get Pro</span></a>
-        <p class="sale-foot"><b>No NVIDIA card needed with Pro.</b> One-time payment, no subscription.</p>
-      </div>
+      <h1>Type a topic.<br>Get the video.</h1>
+      <p class="lead">OMNITUBE writes the script, records the voice, animates every scene and adds captions and music. You press upload. Free on Windows and Mac.</p>
       <div class="free9">
-        <div class="free9-r"><span class="free9-k">Or start free</span><a class="btn primary dl store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.4/OMNITUBE_Setup_2.0.4.exe"><svg class="osi" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.2H3zM11.5 4.3 21 3v8.6h-9.5zM3 12.4h7.5v7.2L3 18.5zM11.5 12.4H21V21l-9.5-1.3z"/></svg><span class="st"><small>Free download for</small><b>Windows</b></span></a><a class="btn dlmac store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.2/OMNITUBE_Mac_2.0.2.dmg"><svg class="osi" viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg><span class="st"><small>Free download for</small><b>macOS</b></span></a></div>
+        <div class="free9-r"><span class="free9-k">Free download</span><a class="btn primary dl store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.4/OMNITUBE_Setup_2.0.4.exe"><svg class="osi" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.2H3zM11.5 4.3 21 3v8.6h-9.5zM3 12.4h7.5v7.2L3 18.5zM11.5 12.4H21V21l-9.5-1.3z"/></svg><span class="st"><small>Free download for</small><b>Windows</b></span></a><a class="btn dlmac store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.2/OMNITUBE_Mac_2.0.2.dmg"><svg class="osi" viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg><span class="st"><small>Free download for</small><b>macOS</b></span></a></div>
         <div class="meta"><a class="saclink" href="#sac">Windows blocked the installer? Here is the fix.</a>&ensp;&middot;&ensp;<a class="saclink" href="#defender">Defender flagged OMNITUBE.exe? Allow it here.</a>&ensp;&middot;&ensp;<a class="saclink" href="#mac-install" onclick="var e=document.getElementById('mac-install');if(e)e.open=true">On a Mac? Here is how to open it.</a></div>
-        <p class="free9-n">The free version has no watermark and needs an NVIDIA RTX card.</p>
+        <p class="free9-n">The free version has no watermark and needs an NVIDIA RTX card. No RTX card? <a href="#pro">OMNITUBE Pro</a> makes everything in the cloud.</p>
+        <a class="rv-mini" href="#reviews"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><span>5.0 from buyers &middot; Read reviews</span></a>
       </div>
     </div>
     <div class="ed" id="ed" aria-label="OMNITUBE Timeline editor, animated">
@@ -754,6 +759,26 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
     <p class="scap" id="scap"></p>
   </div>
 </div>
+
+<section id="made"><div class="wrap">
+  <div class="kicker">Made with OMNITUBE</div>
+  <h2>Real Shorts, made from one topic</h2>
+  <p class="sub">Two faceless channels, Max Tells Why and Orbo Films, are made entirely with Omni Shorts. No editing, no camera, no stock footage. Tap a Short to watch it with sound.</p>
+  <div class="mw-how">
+    <div><i>1</i><b>Type a topic</b><span>&ldquo;Why railroad tracks have gaps&rdquo;</span></div>
+    <div><i>2</i><b>OMNITUBE makes it</b><span>Script, voice, 3D animation, word-synced captions, music and sound</span></div>
+    <div><i>3</i><b>Upload</b><span>3 titles, description, tags and a thumbnail are ready with every Short</span></div>
+  </div>
+  <div class="mw-g">
+    <figure class="mw"><div class="mw-ph"><video src="assets/made/rail-gaps.mp4" poster="assets/made/rail-gaps.jpg" preload="none" playsinline controls></video><span class="mw-sty">Tall Tale 3D</span></div><figcaption><b>Why Railroad Tracks Have Gaps</b><a href="https://www.youtube.com/@MaxTellsWhy/shorts" target="_blank" rel="noopener">Max Tells Why</a></figcaption></figure>
+    <figure class="mw"><div class="mw-ph"><video src="assets/made/hole-derinkuyu.mp4" poster="assets/made/hole-derinkuyu.jpg" preload="none" playsinline controls></video><span class="mw-sty">Cutaway 3D</span></div><figcaption><b>How a Hole in a Basement Led to an Underground City</b><a href="https://www.youtube.com/channel/UCKODjYuARMF-WvFTb-K4Fig/shorts" target="_blank" rel="noopener">Orbo Films</a></figcaption></figure>
+    <figure class="mw"><div class="mw-ph"><video src="assets/made/dash-cams.mp4" poster="assets/made/dash-cams.jpg" preload="none" playsinline controls></video><span class="mw-sty">Tall Tale 3D</span></div><figcaption><b>Why Russian Drivers Film Everything</b><a href="https://www.youtube.com/@MaxTellsWhy/shorts" target="_blank" rel="noopener">Max Tells Why</a></figcaption></figure>
+    <figure class="mw"><div class="mw-ph"><video src="assets/made/hole-yakhchal.mp4" poster="assets/made/hole-yakhchal.jpg" preload="none" playsinline controls></video><span class="mw-sty">Cutaway 3D</span></div><figcaption><b>How a Hole in the Desert Becomes a Freezer</b><a href="https://www.youtube.com/channel/UCKODjYuARMF-WvFTb-K4Fig/shorts" target="_blank" rel="noopener">Orbo Films</a></figcaption></figure>
+    <figure class="mw"><div class="mw-ph"><video src="assets/made/pilot-meals.mp4" poster="assets/made/pilot-meals.jpg" preload="none" playsinline controls></video><span class="mw-sty">Tall Tale 3D</span></div><figcaption><b>Why Pilots Never Eat the Same Meal</b><a href="https://www.youtube.com/@MaxTellsWhy/shorts" target="_blank" rel="noopener">Max Tells Why</a></figcaption></figure>
+    <figure class="mw"><div class="mw-ph"><video src="assets/made/hole-trench.mp4" poster="assets/made/hole-trench.jpg" preload="none" playsinline controls></video><span class="mw-sty">Cutaway 3D</span></div><figcaption><b>How a Hole in a Field Becomes a War Trench</b><a href="https://www.youtube.com/channel/UCKODjYuARMF-WvFTb-K4Fig/shorts" target="_blank" rel="noopener">Orbo Films</a></figcaption></figure>
+  </div>
+  <div class="rv-cta"><a class="btn primary big" href="#pro">Make Shorts like these with Pro</a><span>Shown as rendered, only resized for the web.</span></div>
+</div></section>
 
 <section id="shorts"><div class="wrap">
   <div class="kicker">New in OMNITUBE 2</div>
@@ -936,9 +961,9 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
       </div>
     </div>
     <div class="plan">
-      <span class="tag">50% OFF</span>
+      <span class="tag">MOST POPULAR</span>
       <h3>Pro</h3>
-      <div class="price"><s>$40</s><b>$20</b></div>
+      <div class="price"><b>$20</b></div>
       <div class="per">One time. 1 PC, Windows or Mac.</div>
       <ul><li>Runs on any laptop: cloud AI on your own keys</li><li>Omni Shorts, Documentary Studio and Timeline editor</li><li>Publish to YouTube, TikTok and Instagram</li><li>Keeps working forever, updates for 1 year</li></ul>
       <div class="acts"><a class="btn primary big" href="https://theharisai.gumroad.com/l/omnitube-pro" target="_blank" rel="noopener">Get Pro, $20</a></div>
@@ -990,7 +1015,7 @@ header .wrap.nav,main .wrap.hero{width:min(1480px,100% - 48px)}
     <div class="card"><h3>Use it from Claude</h3><p>Add OMNITUBE to Claude Desktop with one click. Ask Claude for a video: it writes the script and OMNITUBE builds it.</p></div>
     <div class="card"><h3>Export and 4K</h3><p>Premiere Pro and CapCut projects with every layer and keyframe, your own watermark, lip sync and a sharp 4K master.</p></div>
   </div>
-  <p class="sub" style="margin-top:22px"><a href="https://theharisai.gumroad.com/l/omnitube-pro" target="_blank" rel="noopener">Get OMNITUBE Pro</a>: $20 one time (was $40), or Lifetime for every future version. Follow <a href="https://www.instagram.com/theharisai/" target="_blank" rel="noopener">@theharisai</a> or join the <a href="https://discord.gg/h5b4GgTXv" target="_blank" rel="noopener">Discord</a> for news and tips.</p>
+  <p class="sub" style="margin-top:22px"><a href="https://theharisai.gumroad.com/l/omnitube-pro" target="_blank" rel="noopener">Get OMNITUBE Pro</a>: $20 one time, or Lifetime for every future version. Follow <a href="https://www.instagram.com/theharisai/" target="_blank" rel="noopener">@theharisai</a> or join the <a href="https://discord.gg/h5b4GgTXv" target="_blank" rel="noopener">Discord</a> for news and tips.</p>
 </div></section>
 
 <section id="requirements"><div class="wrap">
@@ -1238,6 +1263,7 @@ for(var k in HOME){ST[k].x=ed.clientWidth*HOME[k][0];ST[k].y=ed.clientHeight*HOM
 requestAnimationFrame(frame);
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){q('#edSlot').classList.add('fill');q('#edVslot').classList.add('grow');q('#edOff').classList.add('on');q('#edCapbar').classList.add('on');for(var k2 in ST)ST[k2].el.style.display='none';return}
 [lScript,lFoot,lVoice,lCap,lMusic,lSfx,lGrade,lThumb,lRender,lPub].forEach(function(f){f()})})();</script>
+<script>document.querySelectorAll('.mw video').forEach(function(v){v.addEventListener('play',function(){document.querySelectorAll('.mw video').forEach(function(o){if(o!==v)o.pause()})})});</script>
 </body>
 </html>
 
