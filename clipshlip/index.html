@@ -85,6 +85,7 @@ section{padding-top:var(--gap)}
 .form input::placeholder{color:#7d7d78}
 .form input:focus{outline:2px solid var(--lime);outline-offset:1px;border-color:transparent}
 .prolaunch{margin:6px 0 0;font-size:14px;font-weight:600;color:var(--lime,#d4ff3a)}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--lime);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .form .msg{min-height:1.4em;margin:0;font-size:13.5px;color:var(--sec)}
 .form .msg.ok{color:var(--lime)}
 .form .msg.err{color:#ffb4a8}
@@ -283,16 +284,17 @@ footer p{margin:6px 0}
 <main id="top">
 <div class="wrap hero">
 <div class="hero-copy">
-<span class="badge"><b id="ver">v2.0.0</b>Free for Windows · Runs on your own PC</span>
+<span class="badge"><b id="ver">v2.0.0</b>Free for Windows and Mac · Runs on your own computer</span>
 <h1>Your next <span class="lime">viral clip</span> is already in the stream.</h1>
 <p class="sub">ClipShlip finds the best moments in your VODs and podcasts and turns them into captioned vertical clips. Runs on your PC. Free, no credits, no watermark, no upload.</p>
 <div class="cta">
 <a class="btn pri big" data-dl="win" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.0.0/ClipShlip-Setup-2.0.0-Windows.exe"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.6l7.4-1v7H3V5.6zm0 12.8l7.4 1v-7H3v6zm8.2 1.1L21 21v-8.6h-9.8v7.1zm0-15V11.6H21V3l-9.8 1.5z"/></svg>Download free for Windows</a>
-<button class="btn ghost big" type="button" id="macbtn" data-track="mac_notify_open" aria-expanded="false" aria-controls="macform"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Mac: get notified</button>
+<a class="btn ghost big" data-dl="mac" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.1.0/ClipShlip-2.1.0-arm64-mac.dmg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Download for Mac</a>
 </div>
 <p class="dlmeta" data-meta="win">Windows 10 and 11 · .EXE · 196 MB · v2.0.0</p>
+<p class="dlmeta">Mac with Apple Silicon (M1 or newer) · .DMG · 169 MB · v2.1.0 · <button class="linkbtn" type="button" id="macbtn" data-track="mac_notify_open" aria-expanded="false" aria-controls="macform">Intel Mac: get notified</button></p>
 <form class="form notify" id="macform" data-ref="mac" hidden novalidate>
-<label for="macemail">Get one email when ClipShlip for Mac is ready.</label>
+<label for="macemail">Get one email when ClipShlip for Intel Macs is ready.</label>
 <div class="row"><input id="macemail" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><input class="sr" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn ghost" type="submit">Notify me</button></div>
 <p class="msg" role="status" aria-live="polite"></p>
 </form>
@@ -458,7 +460,8 @@ footer p{margin:6px 0}
 <details><summary>Can it clip a live stream while it is live?</summary><p>Live clipping arrives in the next update. A stream that has ended works today: paste its link as a video.</p></details>
 <details><summary>I have ClipShlip 2.0. How do I update?</summary><p>ClipShlip 2 tells you when a new version is ready. Click Update and it installs itself. You can also download the newest version from this page.</p></details>
 <details><summary>I have ClipShlip 1.4. How do I get ClipShlip 2?</summary><p>Download ClipShlip 2 from this page and run the installer. ClipShlip 1.4 does not update itself, because ClipShlip 2 is a new app.</p></details>
-<details><summary>When is the Mac version coming?</summary><p>ClipShlip 2 for Mac is being built now. Use "Mac: get notified" at the top of this page and you get one email when it is ready.</p></details>
+<details><summary>Is there a Mac version?</summary><p>Yes. ClipShlip 2.1 runs on Macs with Apple Silicon (M1 or newer) and macOS 12 or later. Use "Download for Mac" at the top of this page. A version for Intel Macs is being built; use "Intel Mac: get notified" and you get one email when it is ready.</p></details>
+<details><summary>Mac says it cannot check ClipShlip. What do I do?</summary><ol><li>Open the .dmg and drag ClipShlip to Applications.</li><li>Open ClipShlip. When macOS says it cannot check the app, click <b>Done</b>.</li><li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to ClipShlip.</li><li>Click <b>Open</b>. You only do this once.</li></ol></details>
 <details><summary>Can I get a refund on Pro?</summary><p>All sales are final. Try ClipShlip Free first; Pro is the same app with more power, so you know it runs on your PC before you pay.</p></details>
 </div>
 </div>
@@ -507,8 +510,8 @@ $$('[data-dl="win"]').forEach(function(el){el.href=a.browser_download_url});
 var v=rel.tag_name.replace(/^v/,'');$('#ver').textContent='v'+v;
 $$('[data-meta="win"]').forEach(function(el){el.textContent='Windows 10 and 11 · .EXE · '+Math.round(a.size/1048576)+' MB · v'+v})}).catch(function(){});
 /* A download click counts at once (max 1 per visitor per minute on the server). */
-$$('[data-dl="win"]').forEach(function(el){el.addEventListener('click',function(){
-fetch(API+'?click=win',{method:'POST',keepalive:true}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.total)keep(d.total)}).catch(function(){})})});
+$$('[data-dl]').forEach(function(el){el.addEventListener('click',function(){
+fetch(API+'?click='+(el.dataset.dl==='mac'?'mac':'win'),{method:'POST',keepalive:true}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.total)keep(d.total)}).catch(function(){})})});
 
 /* ---- Lazy videos: load and play only while on screen, always muted ---- */
 function arm(v){if(!v.src&&v.dataset.src){v.src=v.dataset.src}}
@@ -535,7 +538,7 @@ f.addEventListener('submit',function(ev){ev.preventDefault();var email=(inp.valu
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){msg.className='msg err';msg.textContent='Enter a valid email address.';inp.focus();return}
 btn.disabled=true;msg.className='msg';msg.textContent='Saving...';
 fetch(LEAD_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,product:'clipshlip',ref:f.dataset.ref+(src?':'+src:''),website:(f.querySelector('input[name=website]')||{}).value||''})})
-.then(function(r){return r.json().catch(function(){return {ok:false}})}).then(function(d){if(!d||!d.ok)throw new Error((d&&d.error)||'save');if(window.thaiTrack)window.thaiTrack('lead_'+f.dataset.ref);msg.className='msg ok';msg.textContent=f.dataset.ref==='mac'?'Done. You will get one email when the Mac version is ready.':'Done. You will get one email when Pro launches.';inp.value=''})
+.then(function(r){return r.json().catch(function(){return {ok:false}})}).then(function(d){if(!d||!d.ok)throw new Error((d&&d.error)||'save');if(window.thaiTrack)window.thaiTrack('lead_'+f.dataset.ref);msg.className='msg ok';msg.textContent=f.dataset.ref==='mac'?'Done. You will get one email when the Intel Mac version is ready.':'Done. You will get one email when Pro launches.';inp.value=''})
 .catch(function(){msg.className='msg err';msg.textContent='That did not save. Check your connection and try again.'})
 .then(function(){btn.disabled=false})})}
 bindForm($('#macform'));bindForm($('#proform'));
