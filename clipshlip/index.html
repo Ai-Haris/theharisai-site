@@ -440,8 +440,8 @@ footer p{margin:6px 0}
 <p class="msg" role="status" aria-live="polite"></p>
 </form>
 <div class="buy" id="probuy" hidden>
-<a class="btn pri big" id="buyyear" href="#" target="_blank" rel="noopener">Get Pro, $15 for 1 year</a>
-<a class="btn ghost big" id="buylife" href="#" target="_blank" rel="noopener">Get Lifetime, $45</a>
+<a class="btn pri big" id="buyyear" href="https://theharisai.gumroad.com/l/clipshlip?option=RZmk3UJhp9PpMCGiUFzgjw%3D%3D" target="_blank" rel="noopener">Get Pro, $15 for 1 year</a>
+<a class="btn ghost big" id="buylife" href="https://theharisai.gumroad.com/l/clipshlip?option=UtkDXL00M66_Xu8cehkp4w%3D%3D" target="_blank" rel="noopener">Get Lifetime, $45</a>
 </div>
 </div>
 </div>
@@ -485,8 +485,9 @@ footer p{margin:6px 0}
 
 <script>
 /* Switch to true on Pro launch day: the email form becomes the Gumroad buttons. */
-var PRO_LIVE=false;
+var PRO_LIVE=true;
 var PRO_URL='https://theharisai.gumroad.com/l/clipshlip';
+var PRO_YEAR=PRO_URL+'?option=RZmk3UJhp9PpMCGiUFzgjw%3D%3D',PRO_LIFE=PRO_URL+'?option=UtkDXL00M66_Xu8cehkp4w%3D%3D';
 var LEAD_API='https://lmahtkrmcrszlqqdqssn.supabase.co/functions/v1/lead';
 (function(){
 var REPO='Ai-Haris/ClipShlip-Releases',FLOOR=35923,KEY='cs_dl2';
@@ -547,7 +548,7 @@ macbtn.addEventListener('click',function(){var open=macform.hidden;macform.hidde
 
 /* ---- Pro: email form until launch, Gumroad buttons after ---- */
 if(PRO_LIVE){$('#proform').hidden=true;$('#probuy').hidden=false;$('#protitle').textContent='ClipShlip Pro. Early access is open.';
-$('#prosub').textContent='Pay once. Pro unlocks in the app you already have.';$('#buyyear').href=PRO_URL;$('#buylife').href=PRO_URL}
+$('#prosub').textContent='Pay once on Gumroad. Your key unlocks Pro in the app you already have, on Windows or Mac.';$('#buyyear').href=PRO_YEAR;$('#buylife').href=PRO_LIFE}
 
 /* ---- Hero showcase: three clip types from the app's Home (Google Flow videos, AI people only) ---- */
 var M=function(n){return 'media/'+n};
