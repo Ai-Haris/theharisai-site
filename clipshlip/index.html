@@ -547,7 +547,7 @@ var macbtn=$('#macbtn'),macform=$('#macform');
 macbtn.addEventListener('click',function(){var open=macform.hidden;macform.hidden=!open;macbtn.setAttribute('aria-expanded',open?'true':'false');if(open)$('#macemail').focus()});
 
 /* ---- Pro: email form until launch, Gumroad buttons after ---- */
-if(PRO_LIVE){$('#proform').hidden=true;$('#probuy').hidden=false;$('#protitle').textContent='ClipShlip Pro. Early access is open.';
+if(PRO_LIVE){$('#proform').hidden=true;$('#proform').style.display='none';$('#probuy').hidden=false;$('#protitle').textContent='ClipShlip Pro. Early access is open.';
 $('#prosub').textContent='Pay once on Gumroad. Your key unlocks Pro in the app you already have, on Windows or Mac.';$('#buyyear').href=PRO_YEAR;$('#buylife').href=PRO_LIFE}
 
 /* ---- Hero showcase: three clip types from the app's Home (Google Flow videos, AI people only) ---- */
