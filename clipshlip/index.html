@@ -84,6 +84,7 @@ section{padding-top:var(--gap)}
 .form input{min-height:48px;width:100%;padding:0 16px;border-radius:14px;border:1px solid var(--line2);background:#0e0f10;color:var(--ink);font:500 15px Inter,sans-serif}
 .form input::placeholder{color:#7d7d78}
 .form input:focus{outline:2px solid var(--lime);outline-offset:1px;border-color:transparent}
+.prolaunch{margin:6px 0 0;font-size:14px;font-weight:600;color:var(--lime,#d4ff3a)}
 .form .msg{min-height:1.4em;margin:0;font-size:13.5px;color:var(--sec)}
 .form .msg.ok{color:var(--lime)}
 .form .msg.err{color:#ffb4a8}
@@ -373,7 +374,7 @@ footer p{margin:6px 0}
 <table>
 <thead><tr><th scope="col"><span class="sr">Compared</span></th><th scope="col" class="us">ClipShlip</th><th scope="col">OpusClip</th><th scope="col">StreamLadder</th><th scope="col">Eklipse</th></tr></thead>
 <tbody>
-<tr><th scope="row">Price</th><td class="us">Free $0<br>Pro $20 a year</td><td>$15 to $29 a month</td><td>AI clipping $27 a month</td><td>About $15 to $24.99 a month</td></tr>
+<tr><th scope="row">Price</th><td class="us">Free $0<br>Pro $15 for 1 year (launch price)</td><td>$15 to $29 a month</td><td>AI clipping $27 a month</td><td>About $15 to $24.99 a month</td></tr>
 <tr><th scope="row">Hour limits</th><td class="us">None</td><td>60 to 300 minutes of video a month, by plan</td><td>Free plan has no AI clipping, 200 MB uploads</td><td>Free plan is a preview, no export</td></tr>
 <tr><th scope="row">Upload needed</th><td class="us">No, runs on your PC</td><td>Yes, cloud</td><td>Yes, cloud</td><td>Yes, cloud</td></tr>
 <tr><th scope="row">Watermark on free</th><td class="us">No</td><td>Yes</td><td>Free exports are 720p</td><td>Free cannot export</td></tr>
@@ -410,20 +411,25 @@ footer p{margin:6px 0}
 <tr><th scope="row">Local AI clipping</th><td class="yes">Yes</td><td class="us yes">Yes</td></tr>
 <tr><th scope="row">Gaming engine with chat</th><td class="yes">Yes</td><td class="us yes">Yes</td></tr>
 <tr><th scope="row">Transcript editor</th><td class="yes">Yes</td><td class="us yes">Yes</td></tr>
-<tr><th scope="row">Clips per video</th><td>10</td><td class="us">50</td></tr>
+<tr><th scope="row">Clips per video</th><td>10</td><td class="us">Unlimited</td></tr>
 <tr><th scope="row">Export size</th><td>1080p</td><td class="us">1440p and 4K</td></tr>
 <tr><th scope="row">Caption styles</th><td>12 plus the AE Text pack</td><td class="us">All</td></tr>
 <tr><th scope="row">Timeline editor</th><td class="no">No</td><td class="us yes">Yes</td></tr>
 <tr><th scope="row">Batch export</th><td class="no">No</td><td class="us yes">Yes</td></tr>
 <tr><th scope="row">AI agent control (MCP)</th><td class="no">No</td><td class="us yes">Yes</td></tr>
 <tr><th scope="row">Campaign mode for clippers</th><td class="no">No</td><td class="us yes">Yes</td></tr>
+<tr><th scope="row">Your own API keys</th><td class="no">No</td><td class="us yes">Yes</td></tr>
+<tr><th scope="row">AI Hook, a spoken intro on each clip</th><td class="no">No</td><td class="us yes">Yes</td></tr>
+<tr><th scope="row">Captions in other languages</th><td class="no">No</td><td class="us">Yes, with your own API key</td></tr>
 <tr><th scope="row">Live clipping</th><td class="no">No</td><td class="us"><span class="soon">Next update</span></td></tr>
+<tr><th scope="row">Auto posting</th><td class="no">No</td><td class="us"><span class="soon">Next update</span></td></tr>
 </tbody>
 </table>
 </div>
 <div class="procard">
-<h3 id="protitle">ClipShlip Pro, launching soon.</h3>
-<div class="price"><span><b>$20</b>a year</span><span><b>$99</b>lifetime</span></div>
+<h3 id="protitle">ClipShlip Pro. Early access.</h3>
+<div class="price"><span><b>$15</b>for 1 year</span><span><b>$45</b>lifetime</span></div>
+<p class="prolaunch">Launch price for the first 20 buyers only. The price goes up after launch.</p>
 <p id="prosub">Leave your email and you get one message the day Pro goes on sale.</p>
 <form class="form" id="proform" data-ref="pro" novalidate>
 <label class="sr" for="proemail">Email address</label>
@@ -432,12 +438,12 @@ footer p{margin:6px 0}
 <p class="msg" role="status" aria-live="polite"></p>
 </form>
 <div class="buy" id="probuy" hidden>
-<a class="btn pri big" id="buyyear" href="#" target="_blank" rel="noopener">Get Pro, $20 a year</a>
-<a class="btn ghost big" id="buylife" href="#" target="_blank" rel="noopener">Get Lifetime, $99</a>
+<a class="btn pri big" id="buyyear" href="#" target="_blank" rel="noopener">Get Pro, $15 for 1 year</a>
+<a class="btn ghost big" id="buylife" href="#" target="_blank" rel="noopener">Get Lifetime, $45</a>
 </div>
 </div>
 </div>
-<p class="fine">All sales are final. Try ClipShlip Free first; Pro is the same app with more power, so you know it runs on your PC before you pay.</p>
+<p class="fine">Early access means you get Pro now and help shape it. If Pro does not run on your PC, message me and I will make it right. All sales are final, so try ClipShlip Free first: Pro is the same app with more power.</p>
 </div>
 </section>
 
@@ -445,12 +451,13 @@ footer p{margin:6px 0}
 <div class="wrap">
 <div class="head c"><h2 id="faq-h">Questions</h2></div>
 <div class="faq">
-<details><summary>Is ClipShlip really free?</summary><p>Yes. The Windows app is free, with no account, no credits and no watermark. Pro adds more clips per video, 4K export, every caption style and tools for paid clippers. The free app keeps working either way.</p></details>
+<details><summary>Is ClipShlip really free?</summary><p>Yes. The Windows app is free, with no account, no credits and no watermark. Pro adds unlimited clips per video, 4K export, every caption style, AI Hook and your own API keys. The free app keeps working either way.</p></details>
 <details><summary>Does my video get uploaded anywhere?</summary><p>No. Speech to text, the AI judge and rendering all run on your own PC. Your video stays on your computer.</p></details>
 <details><summary>Windows says "Windows protected your PC". Is that normal?</summary><ol><li>Yes. ClipShlip is not code-signed yet, so Windows warns about it like any new app.</li><li>Click <b>More info</b>, then <b>Run anyway</b>.</li><li>If your antivirus stops it, allow the file. New unsigned apps get flagged by mistake.</li><li>First-time setup picks the speech model for your PC and installs it.</li></ol></details>
 <details><summary>What does my PC need?</summary><p>Windows 10 or 11, 64-bit, 8 GB RAM (16 GB recommended) and about 3 GB of free space. An NVIDIA graphics card is recommended; it also runs on the processor, just slower. On an NVIDIA RTX card a 5 minute video is usually done in 3 to 6 minutes.</p></details>
 <details><summary>Can it clip a live stream while it is live?</summary><p>Live clipping arrives in the next update. A stream that has ended works today: paste its link as a video.</p></details>
-<details><summary>I have ClipShlip 1.4. How do I get 2.0?</summary><p>Download 2.0 from this page and run the installer. ClipShlip 1.4 does not update itself to 2.0, because 2.0 is a new app.</p></details>
+<details><summary>I have ClipShlip 2.0. How do I update?</summary><p>ClipShlip 2 tells you when a new version is ready. Click Update and it installs itself. You can also download the newest version from this page.</p></details>
+<details><summary>I have ClipShlip 1.4. How do I get ClipShlip 2?</summary><p>Download ClipShlip 2 from this page and run the installer. ClipShlip 1.4 does not update itself, because ClipShlip 2 is a new app.</p></details>
 <details><summary>When is the Mac version coming?</summary><p>ClipShlip 2 for Mac is being built now. Use "Mac: get notified" at the top of this page and you get one email when it is ready.</p></details>
 <details><summary>Can I get a refund on Pro?</summary><p>All sales are final. Try ClipShlip Free first; Pro is the same app with more power, so you know it runs on your PC before you pay.</p></details>
 </div>
@@ -536,7 +543,7 @@ var macbtn=$('#macbtn'),macform=$('#macform');
 macbtn.addEventListener('click',function(){var open=macform.hidden;macform.hidden=!open;macbtn.setAttribute('aria-expanded',open?'true':'false');if(open)$('#macemail').focus()});
 
 /* ---- Pro: email form until launch, Gumroad buttons after ---- */
-if(PRO_LIVE){$('#proform').hidden=true;$('#probuy').hidden=false;$('#protitle').textContent='ClipShlip Pro is here.';
+if(PRO_LIVE){$('#proform').hidden=true;$('#probuy').hidden=false;$('#protitle').textContent='ClipShlip Pro. Early access is open.';
 $('#prosub').textContent='Pay once. Pro unlocks in the app you already have.';$('#buyyear').href=PRO_URL;$('#buylife').href=PRO_URL}
 
 /* ---- Hero showcase: three clip types from the app's Home (Google Flow videos, AI people only) ---- */
