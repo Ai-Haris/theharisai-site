@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-15",
   "products": [
     {
       "id": "omnitube",
@@ -8,7 +8,10 @@
       "status": "paid",
       "price": 20,
       "lifetime_price": 99,
-      "platforms": ["Windows", "macOS"],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
       "hero_image": "/omnitube/assets/shots/o2make.webp",
       "demo_video": "",
       "page_url": "/omnitube/",
@@ -22,13 +25,37 @@
       "badge": "Windows + Mac"
     },
     {
+      "id": "yt-automation-guide",
+      "name": "YouTube Automation Master System",
+      "tagline": "Free 42 page guide: faceless Shorts and long videos with Claude and OMNITUBE.",
+      "status": "free",
+      "price": 0,
+      "lifetime_price": null,
+      "platforms": [
+        "PDF guide"
+      ],
+      "hero_image": "/guides/cover.webp",
+      "demo_video": "",
+      "page_url": "/guides/",
+      "gumroad_url": "https://theharisai.gumroad.com/l/youtube-automation-system",
+      "features": [
+        "Niche, hooks, scripts, long videos",
+        "Weekly analytics loop and 90 day plan",
+        "Full kit free with OMNITUBE Pro"
+      ],
+      "category": "video",
+      "badge": "Free guide"
+    },
+    {
       "id": "clipshlip",
       "name": "ClipShlip",
       "tagline": "Long streams and podcasts into captioned vertical clips.",
       "status": "free",
       "price": 0,
       "lifetime_price": null,
-      "platforms": ["Windows"],
+      "platforms": [
+        "Windows"
+      ],
       "hero_image": "/clipshlip/media/streamer.webp",
       "demo_video": "/clipshlip/media/streamer.mp4",
       "page_url": "/clipshlip/",
@@ -48,7 +75,9 @@
       "status": "free",
       "price": 0,
       "lifetime_price": null,
-      "platforms": ["Claude skill"],
+      "platforms": [
+        "Claude skill"
+      ],
       "hero_image": "/omnishorts/img/deep-dive.webp",
       "demo_video": "",
       "page_url": "/omnishorts/",
@@ -68,7 +97,9 @@
       "status": "free",
       "price": 0,
       "lifetime_price": null,
-      "platforms": ["Claude"],
+      "platforms": [
+        "Claude"
+      ],
       "hero_image": "/styles/thumbs/06-orbit-title.jpg",
       "demo_video": "/styles/loops/06-orbit-title.mp4",
       "page_url": "/styles/",
