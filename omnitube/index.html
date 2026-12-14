@@ -734,8 +734,16 @@ h2{margin:10px 0 12px}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* Made with OMNITUBE */
 #made .gallery{margin-top:24px}
+/* Pro first hero + comparison up top (14 Dec) */
+.pro9{margin-bottom:4px}.pro9 .pro9-b{height:56px;padding:0 30px;font-size:17px}.pro9 .pro9-c{height:56px;padding:0 24px;font-size:15.5px}
+.pro9-note{margin:12px 0 14px;color:#FFB547;font-weight:600;font-size:14.5px;line-height:1.45}
+.pro9-trust{margin:8px 0 0;color:var(--faint);font-size:13.5px}
+#compare .cmp th:nth-child(3),#compare .cmp td:nth-child(3){background:rgba(255,45,64,.08)}
+.cmp-life{margin:18px auto 0;max-width:720px;text-align:center;color:var(--muted);font-size:15px}.cmp-life b{color:var(--text)}
+.cmp-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+@media(max-width:520px){.pro9 .pro9-b,.pro9 .pro9-c,.cmp-cta .btn{width:100%;justify-content:center}}
 /* Free vs Pro */
-.why7.in{max-width:none;margin:56px 0 0}
+.why7.in{max-width:none;margin:24px 0 0}
 .why7.in .h3s{margin:0 0 22px}
 .why7.in .why7-g{gap:var(--gap)}
 .why7.in .why7-g>div{padding:22px;border-radius:var(--r);border:1px solid var(--line);background:var(--glass)}
@@ -804,7 +812,7 @@ details code{overflow-wrap:anywhere;word-break:break-word}
 <a class="ticker" href="#pricing" aria-label="OMNITUBE offers"><div class="tk-track"><span><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span><span aria-hidden="true"><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span><span class="tk-i"><span class="chip">PRO</span>OMNITUBE Pro <b>$20</b> one time, no subscription</span><span class="tk-sep">&#10022;</span><span class="tk-i">Free download for Windows and Mac</span><span class="tk-sep">&#10022;</span><span class="tk-i">OMNITUBE 2 with Omni Shorts</span><span class="tk-sep">&#10022;</span></span></div></a>
 <header><div class="wrap nav">
   <a class="brand" href="#"><img src="assets/app_icon.png" alt=""><span class="word">OMNI<b>TUBE</b></span><span class="by">by Haris Ai</span></a>
-  <nav><a href="#demo">Demo</a><a href="#made">Examples</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#pro">Free vs Pro</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <nav><a href="#demo">Demo</a><a href="#made">Examples</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#compare">Free vs Pro</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
   <a class="btn primary dl" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.8/OMNITUBE_Setup_2.0.8.exe">Download</a>
 </div></header>
 
@@ -815,9 +823,11 @@ details code{overflow-wrap:anywhere;word-break:break-word}
       <span id="relnote" hidden></span>
       <div class="dlc" id="dlc"><span class="dot"></span><b class="dln" data-v="0">0</b><span class="lbl">downloads and counting</span><span class="os"><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.2H3zM11.5 4.3 21 3v8.6h-9.5zM3 12.4h7.5v7.2L3 18.5zM11.5 12.4H21V21l-9.5-1.3z"/></svg><svg viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg></span></div>
       <h1>Type a topic.<br>Get the video.</h1>
-      <p class="lead">OMNITUBE writes the script, records the voice, animates every scene and adds captions and music. You press upload. Free on Windows and Mac.</p>
+      <p class="lead">OMNITUBE writes the script, records the voice, animates the scenes and adds captions and music. Shorts and long YouTube videos, with no editing.</p>
       <div class="free9" id="download">
-        <div class="free9-r"><span class="free9-k">Free download</span><a class="btn primary dl store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.8/OMNITUBE_Setup_2.0.8.exe"><svg class="osi" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.2H3zM11.5 4.3 21 3v8.6h-9.5zM3 12.4h7.5v7.2L3 18.5zM11.5 12.4H21V21l-9.5-1.3z"/></svg><span class="st"><small>Free download for</small><b>Windows</b></span></a><a class="btn dlmac store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.2/OMNITUBE_Mac_2.0.2.dmg"><svg class="osi" viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg><span class="st"><small>Free download for</small><b>macOS</b></span></a></div>
+        <div class="free9-r pro9"><a class="btn primary pro9-b" href="https://theharisai.gumroad.com/l/omnitube-pro" target="_blank" rel="noopener">Get Pro, $20 one time</a><a class="btn pro9-c" href="#compare">See Free vs Pro</a></div>
+        <p class="pro9-note">Normal laptop or Mac? Pro is the version that makes AI pictures and clips for you.</p>
+        <div class="free9-r"><span class="free9-k">Or download Free</span><a class="btn dl store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.8/OMNITUBE_Setup_2.0.8.exe"><svg class="osi" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.4v7.2H3zM11.5 4.3 21 3v8.6h-9.5zM3 12.4h7.5v7.2L3 18.5zM11.5 12.4H21V21l-9.5-1.3z"/></svg><span class="st"><small>Free download for</small><b>Windows</b></span></a><a class="btn dlmac store" href="https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.2/OMNITUBE_Mac_2.0.2.dmg"><svg class="osi" viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.2 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.5.9-1.4 1.3-2.8 1.3-2.9 0 0-2.4-.9-2.3-3.6zM14 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.3z"/></svg><span class="st"><small>Free download for</small><b>macOS</b></span></a></div>
         <div class="meta"><a class="saclink" href="#sac">Windows blocked the installer? Here is the fix.</a>&ensp;&middot;&ensp;<a class="saclink" href="#defender">Defender flagged OMNITUBE.exe? Allow it here.</a>&ensp;&middot;&ensp;<a class="saclink" href="#mac-install" onclick="var e=document.getElementById('mac-install');if(e)e.open=true">On a Mac? Here is how to open it.</a></div>
       <form class="lf" data-ref="hero" novalidate>
         <label class="lf-l" for="lf-hero">Not ready to install? Email me the guide</label>
@@ -844,7 +854,8 @@ details code{overflow-wrap:anywhere;word-break:break-word}
           <p class="ch-plan"><span class="ch-tag">Pro, $20 once</span>Windows 10 or 11, or a Mac with Apple Silicon. <a href="#made">See Shorts it made</a></p>
         </div>
       </div>
-        <a class="rv-mini" href="#reviews"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><span>5.0 from buyers &middot; Read reviews</span></a>
+        <a class="rv-mini" href="#reviews"><span class="rv-st" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><span>5.0 on Gumroad &middot; Read reviews</span></a>
+        <p class="pro9-trust">One time, no subscription &middot; Gumroad may lower the price for your country</p>
       </div>
     </div>
     <div class="ed" id="ed" aria-label="OMNITUBE Timeline editor, animated">
@@ -887,6 +898,29 @@ details code{overflow-wrap:anywhere;word-break:break-word}
   <div class="meta"><b id="vlabel">v2.0</b> · Windows 10 and 11 · Free · No watermark · No per-minute fees · Mac (Apple Silicon)</div>
 
 </div>
+
+<section id="compare"><div class="wrap">
+  <div class="kicker">Free vs Pro</div>
+  <h2>Same app, more power</h2>
+  <p class="sub">Pro is the same OMNITUBE, made in the cloud on your own API keys, so it runs on any laptop. You pay the AI providers directly (usually $0.50 to $2 per video), nothing extra to us. Free stays free, with no watermark and no limits.</p>
+  <table class="cmp">
+    <thead><tr><th>What you get</th><th>Free</th><th>Pro</th></tr></thead>
+    <tbody>
+      <tr><td>Full videos: script, voice, captions, music and edit</td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Works without an NVIDIA card, on any laptop or Mac</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Top cloud models: Kling, Veo 3.1, Seedance, Nano Banana, ElevenLabs</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Omni Shorts: 8 styles, Batch Builder, upload kit</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Documentary Studio and Timeline editor</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Publish to YouTube, TikTok and Instagram from the app</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Make videos from Claude Desktop</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Premiere Pro and CapCut export, 4K, your own watermark</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr><td>Priority support on WhatsApp</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
+      <tr class="cmp-p"><td>Price</td><td>$0</td><td>$20 once</td></tr>
+    </tbody>
+  </table>
+  <p class="cmp-life"><b>Lifetime, $99 once:</b> everything in Pro, on Windows and Mac, every future version and priority support.</p>
+  <div class="cmp-cta"><a class="btn primary big" href="https://theharisai.gumroad.com/l/omnitube-pro" target="_blank" rel="noopener">Get Pro, $20 one time</a><a class="btn big" href="#download">Download Free</a></div>
+</div></section>
 
 <section id="demo"><div class="wrap">
   <div class="kicker">See it work</div>
@@ -964,24 +998,8 @@ details code{overflow-wrap:anywhere;word-break:break-word}
 </div></section>
 
 <section id="pro"><div class="wrap">
-  <div class="kicker">Free vs Pro</div>
-  <h2>Same app, more power</h2>
-  <p class="sub">Pro is the same OMNITUBE, made in the cloud on your own API keys, so it runs on any laptop. You pay the AI providers directly (usually $0.50 to $2 per video), nothing extra to us. Free stays free, with no watermark and no limits.</p>
-  <table class="cmp">
-    <thead><tr><th>What you get</th><th>Free</th><th>Pro</th></tr></thead>
-    <tbody>
-      <tr><td>Full videos: script, voice, captions, music and edit</td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Works without an NVIDIA card, on any laptop or Mac</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Top cloud models: Kling, Veo 3.1, Seedance, Nano Banana, ElevenLabs</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Omni Shorts: 8 styles, Batch Builder, upload kit</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Documentary Studio and Timeline editor</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Publish to YouTube, TikTok and Instagram from the app</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Make videos from Claude Desktop</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Premiere Pro and CapCut export, 4K, your own watermark</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr><td>Priority support on WhatsApp</td><td><span class="cmp-n" aria-label="No">&ndash;</span></td><td><span class="cmp-y" aria-label="Yes">&#10003;</span></td></tr>
-      <tr class="cmp-p"><td>Price</td><td>$0</td><td>$20 once</td></tr>
-    </tbody>
-  </table>
+  <div class="kicker">OMNITUBE Pro</div>
+  <h2>What Pro adds</h2>
 
   <div class="why7 in">
     <h3 class="h3s">Why creators pay for Pro</h3>
