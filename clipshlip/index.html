@@ -84,7 +84,7 @@ section{padding-top:var(--gap)}
 .form input{min-height:48px;width:100%;padding:0 16px;border-radius:14px;border:1px solid var(--line2);background:#0e0f10;color:var(--ink);font:500 15px Inter,sans-serif}
 .form input::placeholder{color:#7d7d78}
 .form input:focus{outline:2px solid var(--lime);outline-offset:1px;border-color:transparent}
-.prolaunch{margin:6px 0 0;font-size:14px;font-weight:600;color:var(--lime,#d4ff3a)}
+.prolaunch{margin:18px 0 0;font-size:15px;font-weight:600;color:var(--lime)}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:var(--lime);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .form .msg{min-height:1.4em;margin:0;font-size:13.5px;color:var(--sec)}
 .form .msg.ok{color:var(--lime)}
@@ -146,7 +146,6 @@ thead .us{color:var(--lime);background:rgba(212,255,58,.1)}
 .steps button[aria-selected=true]{border-color:rgba(212,255,58,.55);background:linear-gradient(160deg,rgba(212,255,58,.08),var(--card) 60%)}
 .steps button[aria-selected=true] .n{background:var(--lime);color:#0b0b0c}
 /* free vs pro */
-.plans{display:grid;gap:16px;align-items:start}
 .cmp th,.cmp td{width:auto}
 .cmp table{min-width:0}
 .cmp td:nth-child(2),.cmp td:nth-child(3),.cmp thead th:nth-child(2),.cmp thead th:nth-child(3){text-align:center}
@@ -156,11 +155,29 @@ thead .us{color:var(--lime);background:rgba(212,255,58,.1)}
 .procard{padding:26px;border-radius:24px;background:linear-gradient(160deg,rgba(212,255,58,.1),rgba(20,21,23,.95) 50%);border:1px solid rgba(212,255,58,.32);display:flex;flex-direction:column;gap:14px}
 .procard h3{font-size:26px;font-weight:900;line-height:1.1}
 .procard p{margin:0;color:var(--sec)}
-.price{display:flex;gap:10px;flex-wrap:wrap}
-.price span{padding:8px 14px;border-radius:14px;background:rgba(9,9,10,.6);border:1px solid var(--line2);font-size:14px;color:var(--sec)}
-.price b{font:900 22px Outfit,sans-serif;color:var(--ink);margin-right:4px}
-.buy{display:flex;flex-direction:column;gap:10px}
-.buy[hidden]{display:none}
+.nav-acts{display:flex;align-items:center;gap:8px}
+.nav .btn.pro span{display:inline}
+.prohint{margin:0;font-size:15px;color:var(--sec)}
+.prohint a,.dlnext a.txt{color:var(--lime);font-weight:700;text-underline-offset:3px}
+.dlnext{width:100%;max-width:520px;padding:18px 20px;border-radius:18px;background:linear-gradient(160deg,rgba(212,255,58,.1),var(--card) 60%);border:1px solid rgba(212,255,58,.32)}
+.dlnext[hidden]{display:none}
+.dlnext b{font:800 18px Outfit,sans-serif}
+.dlnext p{margin:4px 0 14px;font-size:15px;color:var(--sec)}
+.dlnext .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.offers{display:grid;gap:16px}
+.offers .procard{position:static}
+.procard.alt{background:var(--card);border-color:var(--line2)}
+.procard ul{list-style:none;margin:0 0 4px;padding:0;display:flex;flex-direction:column;gap:8px;color:var(--sec);font-size:15px}
+.procard li{padding-left:24px;position:relative}
+.procard li::before{content:"";position:absolute;left:3px;top:7px;width:11px;height:6px;border-left:2px solid var(--lime);border-bottom:2px solid var(--lime);transform:rotate(-45deg)}
+.procard .btn{margin-top:auto}
+.amt{font-size:15px;color:var(--sec)}
+.amt b{font:900 46px/1 Outfit,sans-serif;letter-spacing:-.03em;color:var(--ink);margin-right:8px}
+.gains{display:grid;gap:12px;margin:40px 0}
+.gains h3{font-size:18px;font-weight:800;margin-bottom:4px}
+.getkey{margin:0 0 40px;padding:0;list-style:none;display:grid;gap:12px;counter-reset:k}
+.getkey li{counter-increment:k;display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--sec)}
+.getkey li::before{content:counter(k);display:inline-flex;width:28px;height:28px;flex-shrink:0;align-items:center;justify-content:center;border-radius:50%;background:rgba(212,255,58,.14);color:var(--lime);font:900 14px Outfit,sans-serif}
 .fine{margin:18px 0 0;font-size:14px;color:var(--sec);max-width:72ch}
 /* faq */
 .faq{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
@@ -257,8 +274,8 @@ footer p{margin:6px 0}
 .ba{grid-template-columns:minmax(0,1.15fr) auto minmax(0,1fr)}
 .arrow svg{transform:none}
 .formats{grid-template-columns:repeat(3,minmax(0,1fr))}
-.plans{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
-.procard{position:sticky;top:88px}
+.offers{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gains,.getkey{grid-template-columns:repeat(3,minmax(0,1fr))}
 .swipe{display:none}
 .cmp tbody th{position:static}
 }
@@ -277,7 +294,7 @@ footer p{margin:6px 0}
 <nav class="links" aria-label="Sections">
 <a href="#makes">What it makes</a><a href="#local">Why local</a><a href="#how">How it works</a><a href="#pro">Free vs Pro</a><a href="#faq">FAQ</a>
 </nav>
-<a class="btn pri" data-dl="win" aria-label="Download ClipShlip free for Windows" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.1.1/ClipShlip-Setup-2.1.1-Windows.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span>Download free</span></a>
+<div class="nav-acts"><a class="btn ghost pro" href="#pro"><span>Get Pro</span></a><a class="btn pri" data-dl="win" aria-label="Download ClipShlip free for Windows" href="https://github.com/Ai-Haris/ClipShlip-Releases/releases/download/v2.1.1/ClipShlip-Setup-2.1.1-Windows.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span>Download free</span></a></div>
 </div>
 </header>
 
@@ -298,6 +315,12 @@ footer p{margin:6px 0}
 <div class="row"><input id="macemail" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><input class="sr" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn ghost" type="submit">Notify me</button></div>
 <p class="msg" role="status" aria-live="polite"></p>
 </form>
+<div class="dlnext" id="dlnextstep" role="status" hidden>
+<b>Your download has started.</b>
+<p>Free gives you 10 clips per video in 1080p. Pro makes it unlimited, in up to 4K, with AI Hook on every clip.</p>
+<div class="row"><a class="btn pri" id="buyafterdl" href="https://theharisai.gumroad.com/l/clipshlip?option=RZmk3UJhp9PpMCGiUFzgjw%3D%3D" target="_blank" rel="noopener">Get Pro, $15 for 1 year</a><a class="txt" href="#pro">Compare Free and Pro</a></div>
+</div>
+<p class="prohint">Need more than 10 clips per video? <a href="#pro">See Pro, $15 for a full year</a></p>
 <div class="stats" aria-live="polite">
 <div class="stat"><b id="dlnum">35,923</b><span>downloads</span></div>
 <div class="prog"><div class="track" role="progressbar" aria-label="Downloads toward the next milestone" aria-valuemin="0" aria-valuemax="100" id="dlbar"><i></i></div><span id="dlnext">Next stop 40,000</span></div>
@@ -404,8 +427,35 @@ footer p{margin:6px 0}
 
 <section id="pro" aria-labelledby="pro-h">
 <div class="wrap">
-<div class="head"><h2 id="pro-h">Free does the job. Pro does more of it.</h2><p>Same app, same PC. Pro adds volume, resolution and tools for paid clippers.</p></div>
-<div class="plans">
+<div class="head"><h2 id="pro-h">Free finds your clips. <span class="lime">Pro takes the limits off.</span></h2><p>Same app, on your own computer. Cloud clippers charge about $15 to $29 every month. ClipShlip Pro is $15 for the whole year.</p></div>
+<div class="offers">
+<div class="procard">
+<h3>Pro, 1 year</h3>
+<div class="amt"><b>$15</b>one payment</div>
+<ul><li>Every Pro feature for 1 year</li><li>All updates released in that year</li><li>One key, one computer at a time, Windows or Mac</li><li>Does not renew by itself</li></ul>
+<a class="btn pri big" id="buyyear" href="https://theharisai.gumroad.com/l/clipshlip?option=RZmk3UJhp9PpMCGiUFzgjw%3D%3D" target="_blank" rel="noopener">Get Pro, $15 for 1 year</a>
+</div>
+<div class="procard alt">
+<h3>Lifetime</h3>
+<div class="amt"><b>$45</b>one payment</div>
+<ul><li>Every Pro feature, for good</li><li>Every future update included</li><li>One key, one computer at a time, Windows or Mac</li><li>Costs the same as 3 years of Pro</li></ul>
+<a class="btn ghost big" id="buylife" href="https://theharisai.gumroad.com/l/clipshlip?option=UtkDXL00M66_Xu8cehkp4w%3D%3D" target="_blank" rel="noopener">Get Lifetime, $45</a>
+</div>
+</div>
+<p class="prolaunch">Launch price for the first 20 buyers only. The price goes up after launch.</p>
+<div class="gains">
+<div class="pt"><h3>Every clip, not just 10</h3><p>Free stops at 10 clips per video. With Pro you type any number, so one long stream can fill weeks of posts.</p></div>
+<div class="pt"><h3>AI Hook on every clip</h3><p>A short spoken intro, written from what is said in the clip. Use a free PC voice or your own ElevenLabs key.</p></div>
+<div class="pt"><h3>1440p and 4K export</h3><p>Free exports in 1080p. Pro keeps the detail when your source is sharper than that.</p></div>
+<div class="pt"><h3>Fix a clip without leaving the app</h3><p>Fine-tune each clip in the timeline editor, pick from every caption style, then export the whole batch.</p></div>
+<div class="pt"><h3>Built for paid clippers</h3><p>Enter the campaign rules once. Campaign mode checks every clip against them before you post.</p></div>
+<div class="pt"><h3>Your own AI keys</h3><p>Connect Groq, OpenAI, Deepgram, Claude, Gemini or ElevenLabs for faster clipping and captions in other languages. You pay the provider directly.</p></div>
+</div>
+<ol class="getkey" aria-label="How to turn on Pro">
+<li>Pay on Gumroad. Your licence key is on the receipt and in the email.</li>
+<li>Open ClipShlip, then Settings, then ClipShlip Pro.</li>
+<li>Paste the key. Pro turns on in the app you already have.</li>
+</ol>
 <div class="tbl cmp" role="region" aria-label="Free and Pro compared" tabindex="0">
 <table>
 <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col" class="us">Pro</th></tr></thead>
@@ -428,23 +478,6 @@ footer p{margin:6px 0}
 </tbody>
 </table>
 </div>
-<div class="procard">
-<h3 id="protitle">ClipShlip Pro. Early access.</h3>
-<div class="price"><span><b>$15</b>for 1 year</span><span><b>$45</b>lifetime</span></div>
-<p class="prolaunch">Launch price for the first 20 buyers only. The price goes up after launch.</p>
-<p id="prosub">Leave your email and you get one message the day Pro goes on sale.</p>
-<form class="form" id="proform" data-ref="pro" novalidate>
-<label class="sr" for="proemail">Email address</label>
-<input id="proemail" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><input class="sr" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button class="btn pri big" type="submit">Get the launch email</button>
-<p class="msg" role="status" aria-live="polite"></p>
-</form>
-<div class="buy" id="probuy" hidden>
-<a class="btn pri big" id="buyyear" href="https://theharisai.gumroad.com/l/clipshlip?option=RZmk3UJhp9PpMCGiUFzgjw%3D%3D" target="_blank" rel="noopener">Get Pro, $15 for 1 year</a>
-<a class="btn ghost big" id="buylife" href="https://theharisai.gumroad.com/l/clipshlip?option=UtkDXL00M66_Xu8cehkp4w%3D%3D" target="_blank" rel="noopener">Get Lifetime, $45</a>
-</div>
-</div>
-</div>
 <p class="fine">Early access means you get Pro now and help shape it. If Pro does not run on your PC, message me and I will make it right. All sales are final, so try ClipShlip Free first: Pro is the same app with more power.</p>
 </div>
 </section>
@@ -462,6 +495,7 @@ footer p{margin:6px 0}
 <details><summary>I have ClipShlip 1.4. How do I get ClipShlip 2?</summary><p>Download ClipShlip 2 from this page and run the installer. ClipShlip 1.4 does not update itself, because ClipShlip 2 is a new app.</p></details>
 <details><summary>Is there a Mac version?</summary><p>Yes. ClipShlip 2.1 runs on Macs with Apple Silicon (M1 or newer) and macOS 12 or later. Use "Download for Mac" at the top of this page. A version for Intel Macs is being built; use "Intel Mac: get notified" and you get one email when it is ready.</p></details>
 <details><summary>Mac says it cannot check ClipShlip. What do I do?</summary><ol><li>Open the .dmg and drag ClipShlip to Applications.</li><li>Open ClipShlip. When macOS says it cannot check the app, click <b>Done</b>.</li><li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to ClipShlip.</li><li>Click <b>Open</b>. You only do this once.</li></ol></details>
+<details><summary>What happens when my 1 year of Pro ends?</summary><p>Nothing is charged. Pro features turn off and ClipShlip keeps working as the free version. You can buy another year, or choose Lifetime to keep Pro for good.</p></details>
 <details><summary>Can I get a refund on Pro?</summary><p>All sales are final. Try ClipShlip Free first; Pro is the same app with more power, so you know it runs on your PC before you pay.</p></details>
 </div>
 </div>
@@ -484,10 +518,6 @@ footer p{margin:6px 0}
 </footer>
 
 <script>
-/* Switch to true on Pro launch day: the email form becomes the Gumroad buttons. */
-var PRO_LIVE=true;
-var PRO_URL='https://theharisai.gumroad.com/l/clipshlip';
-var PRO_YEAR=PRO_URL+'?option=RZmk3UJhp9PpMCGiUFzgjw%3D%3D',PRO_LIFE=PRO_URL+'?option=UtkDXL00M66_Xu8cehkp4w%3D%3D';
 var LEAD_API='https://lmahtkrmcrszlqqdqssn.supabase.co/functions/v1/lead';
 (function(){
 var REPO='Ai-Haris/ClipShlip-Releases',FLOOR=35923,KEY='cs_dl2';
@@ -532,23 +562,22 @@ var d=null;try{d=JSON.parse(t)}catch(e){return}if(Array.isArray(d))d=d[d.length-
 var cells=$$('[data-run]'),all=true;cells.forEach(function(el){var v=d[el.dataset.run];if(v===undefined||v===null||v===''){all=false}else{el.textContent=String(v)}});
 if(all)$('#nums').hidden=false}).catch(function(){});
 
-/* ---- Email forms (Mac notify, Pro launch) into Supabase leads via the "lead" Edge Function ---- */
+/* ---- Email form (Intel Mac notify) into Supabase leads via the "lead" Edge Function ---- */
 var params=new URLSearchParams(location.search),src=params.get('ref')||params.get('utm_source')||'';
 function bindForm(f){if(!f)return;var msg=f.querySelector('.msg'),inp=f.querySelector('input[type=email]'),btn=f.querySelector('button[type=submit]');
 f.addEventListener('submit',function(ev){ev.preventDefault();var email=(inp.value||'').trim();
 if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){msg.className='msg err';msg.textContent='Enter a valid email address.';inp.focus();return}
 btn.disabled=true;msg.className='msg';msg.textContent='Saving...';
 fetch(LEAD_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,product:'clipshlip',ref:f.dataset.ref+(src?':'+src:''),website:(f.querySelector('input[name=website]')||{}).value||''})})
-.then(function(r){return r.json().catch(function(){return {ok:false}})}).then(function(d){if(!d||!d.ok)throw new Error((d&&d.error)||'save');if(window.thaiTrack)window.thaiTrack('lead_'+f.dataset.ref);msg.className='msg ok';msg.textContent=f.dataset.ref==='mac'?'Done. You will get one email when the Intel Mac version is ready.':'Done. You will get one email when Pro launches.';inp.value=''})
+.then(function(r){return r.json().catch(function(){return {ok:false}})}).then(function(d){if(!d||!d.ok)throw new Error((d&&d.error)||'save');if(window.thaiTrack)window.thaiTrack('lead_'+f.dataset.ref);msg.className='msg ok';msg.textContent='Done. You will get one email when the Intel Mac version is ready.';inp.value=''})
 .catch(function(){msg.className='msg err';msg.textContent='That did not save. Check your connection and try again.'})
 .then(function(){btn.disabled=false})})}
-bindForm($('#macform'));bindForm($('#proform'));
+bindForm($('#macform'));
 var macbtn=$('#macbtn'),macform=$('#macform');
 macbtn.addEventListener('click',function(){var open=macform.hidden;macform.hidden=!open;macbtn.setAttribute('aria-expanded',open?'true':'false');if(open)$('#macemail').focus()});
 
-/* ---- Pro: email form until launch, Gumroad buttons after ---- */
-if(PRO_LIVE){$('#proform').hidden=true;$('#proform').style.display='none';$('#probuy').hidden=false;$('#protitle').textContent='ClipShlip Pro. Early access is open.';
-$('#prosub').textContent='Pay once on Gumroad. Your key unlocks Pro in the app you already have, on Windows or Mac.';$('#buyyear').href=PRO_YEAR;$('#buylife').href=PRO_LIFE}
+/* ---- After a download click: show what Pro adds while the file downloads ---- */
+$$('[data-dl]').forEach(function(el){el.addEventListener('click',function(){$('#dlnextstep').hidden=false;$('.prohint').hidden=true})});
 
 /* ---- Hero showcase: three clip types from the app's Home (Google Flow videos, AI people only) ---- */
 var M=function(n){return 'media/'+n};
@@ -588,7 +617,6 @@ var lastW=0;new ResizeObserver(function(){if(stage.clientWidth!==lastW){lastW=st
 })();
 
 </script>
-<script src="/assets/track.js" defer></script>
 <script src="/assets/track.js" defer></script>
 </body>
 </html>

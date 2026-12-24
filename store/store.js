@@ -16,7 +16,7 @@
 
   function priceHtml(p) {
     if (p.status !== "paid") return '<div class="price">Free</div>';
-    var h = '<div class="price">$' + esc(p.price) + "<small>once</small>";
+    var h = '<div class="price">$' + esc(p.price) + "<small>" + esc(p.price_note || "once") + "</small>";
     var more = ["Free version available"];
     if (p.lifetime_price) more.push("Lifetime $" + esc(p.lifetime_price));
     return h + "<span>" + more.join(" · ") + "</span></div>";
@@ -31,7 +31,7 @@
   }
 
   function card(p) {
-    return '<article class="card" id="p-' + esc(p.id) + '" data-cat="' + esc(p.category) + '" data-status="' + esc(p.status) + '">' +
+    return '<article class="card" id="p-' + esc(p.id) + '" data-cat="' + esc(p.category) + '" data-status="' + esc(p.status) + '"' + (p.free_version ? ' data-free="1"' : "") + '>' +
       mediaHtml(p) +
       '<div class="card-body">' +
       '<div class="card-top"><h3><a href="' + esc(p.page_url) + '" data-track="store_product_click">' + esc(p.name) + "</a></h3>" +
@@ -67,7 +67,7 @@
     chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.filter === filter ? "true" : "false"); });
     var shown = 0;
     Array.prototype.forEach.call(grid.querySelectorAll(".card"), function (el) {
-      var ok = filter === "all" || (filter === "free" ? el.dataset.status === "free" : el.dataset.cat === filter);
+      var ok = filter === "all" || (filter === "free" ? el.dataset.status === "free" || el.dataset.free === "1" : el.dataset.cat === filter);
       el.hidden = !ok;
       if (ok) shown++;
     });

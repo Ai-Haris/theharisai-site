@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-24",
   "products": [
     {
       "id": "omnitube",
@@ -50,23 +50,26 @@
       "id": "clipshlip",
       "name": "ClipShlip",
       "tagline": "Long streams and podcasts into captioned vertical clips.",
-      "status": "free",
-      "price": 0,
-      "lifetime_price": null,
+      "status": "paid",
+      "free_version": true,
+      "price": 15,
+      "price_note": "for 1 year",
+      "lifetime_price": 45,
       "platforms": [
-        "Windows"
+        "Windows",
+        "macOS"
       ],
       "hero_image": "/clipshlip/media/streamer.webp",
       "demo_video": "/clipshlip/media/streamer.mp4",
       "page_url": "/clipshlip/",
-      "gumroad_url": "",
+      "gumroad_url": "https://theharisai.gumroad.com/l/clipshlip",
       "features": [
-        "Free, no credits, no watermark",
-        "Gaming, IRL and podcast clips",
-        "Pro coming soon"
+        "Free: gaming, IRL and podcast clips, no watermark",
+        "Pro adds unlimited clips, 4K export and AI Hook",
+        "Pro $15 for 1 year, Lifetime $45, no subscription"
       ],
       "category": "clipping",
-      "badge": "Free"
+      "badge": "Windows + Mac"
     },
     {
       "id": "omnishorts",
