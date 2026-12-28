@@ -96,6 +96,13 @@ a.btn.gumroad-button .logo-full { display: none; }
 /* Product cards: media, name, one line, price or Free, one button. */
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s3); }
 .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .15s, border-color .15s; }
+/* "All" view: paid products two per row, free tools three per row. */
+@media (min-width: 961px) {
+  .grid.is-all { grid-template-columns: repeat(6, 1fr); }
+  .grid.is-all .card { grid-column: span 3; }
+  .grid.is-all .card[data-status="free"] { grid-column: span 2; }
+  .grid.is-all .card[data-status="free"] h3 { font-size: 19px; }
+}
 .card:hover { box-shadow: var(--shadow); border-color: #D6D6D1; }
 .card[hidden] { display: none; }
 .media { display: block; position: relative; aspect-ratio: 16 / 10; background: var(--ink); overflow: hidden; }
@@ -173,7 +180,7 @@ a.btn.gumroad-button .logo-full { display: none; }
   .hero-acts .btn { flex: 1; }
   .proof-in { flex-direction: column; gap: var(--s1); }
   .sec { padding: var(--s6) 0; }
-  .sec-head { flex-direction: column; align-items: stretch; }
+  .sec-head { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
   .chips { overflow-x: auto; margin: 0 calc(-1 * var(--s2)); padding: 0 var(--s2) 4px; scrollbar-width: none; }
   .chips::-webkit-scrollbar { display: none; }
   .grid { grid-template-columns: 1fr; gap: var(--s2); }

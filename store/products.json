@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "products": [
     {
       "id": "omnitube",
@@ -25,28 +25,6 @@
       "badge": "Windows + Mac"
     },
     {
-      "id": "yt-automation-guide",
-      "name": "YouTube Automation Master System",
-      "tagline": "Free 42 page guide: faceless Shorts and long videos with Claude and OMNITUBE.",
-      "status": "free",
-      "price": 0,
-      "lifetime_price": null,
-      "platforms": [
-        "PDF guide"
-      ],
-      "hero_image": "/guides/cover.webp",
-      "demo_video": "",
-      "page_url": "/guides/",
-      "gumroad_url": "https://theharisai.gumroad.com/l/youtube-automation-system",
-      "features": [
-        "Niche, hooks, scripts, long videos",
-        "Weekly analytics loop and 90 day plan",
-        "Full kit free with OMNITUBE Pro"
-      ],
-      "category": "video",
-      "badge": "Free guide"
-    },
-    {
       "id": "clipshlip",
       "name": "ClipShlip",
       "tagline": "Long streams and podcasts into captioned vertical clips.",
@@ -70,6 +48,77 @@
       ],
       "category": "clipping",
       "badge": "Windows + Mac"
+    },
+    {
+      "id": "claude-business-os",
+      "name": "Claude Business OS",
+      "tagline": "Run your business from one Claude project.",
+      "status": "paid",
+      "free_version": false,
+      "price": 15,
+      "lifetime_price": null,
+      "platforms": [
+        "Guide",
+        "Skills",
+        "Dashboard"
+      ],
+      "hero_image": "/store/img/claude-business-os.webp",
+      "demo_video": "",
+      "page_url": "https://theharisai.gumroad.com/l/claude-business-os",
+      "gumroad_url": "https://theharisai.gumroad.com/l/claude-business-os",
+      "features": [
+        "67 page guide and private setup video",
+        "10 ready skills, 30 prompts, dashboard in 4 designs",
+        "$15 once, updates free for buyers"
+      ],
+      "category": "business",
+      "badge": "New"
+    },
+    {
+      "id": "ai-lead-gen-pro",
+      "name": "AI Lead Generation Pro",
+      "tagline": "Build a lead generation system inside Claude, step by step.",
+      "status": "paid",
+      "free_version": false,
+      "price": 10,
+      "lifetime_price": null,
+      "platforms": [
+        "PDF guide",
+        "70 pages"
+      ],
+      "hero_image": "/store/img/ai-lead-gen-pro.webp",
+      "demo_video": "",
+      "page_url": "https://theharisai.gumroad.com/l/ai-lead-gen-pro",
+      "gumroad_url": "https://theharisai.gumroad.com/l/ai-lead-gen-pro",
+      "features": [
+        "17 chapters, no code",
+        "Prompts, templates and checklists included",
+        "$10 once"
+      ],
+      "category": "business",
+      "badge": "Guide"
+    },
+    {
+      "id": "yt-automation-guide",
+      "name": "YouTube Automation Master System",
+      "tagline": "Free 42 page guide: faceless Shorts and long videos with Claude and OMNITUBE.",
+      "status": "free",
+      "price": 0,
+      "lifetime_price": null,
+      "platforms": [
+        "PDF guide"
+      ],
+      "hero_image": "/store/img/youtube-guide.webp",
+      "demo_video": "",
+      "page_url": "/guides/",
+      "gumroad_url": "https://theharisai.gumroad.com/l/youtube-automation-system",
+      "features": [
+        "Niche, hooks, scripts, long videos",
+        "Weekly analytics loop and 90 day plan",
+        "Full kit free with OMNITUBE Pro"
+      ],
+      "category": "video",
+      "badge": "Free guide"
     },
     {
       "id": "omnishorts",

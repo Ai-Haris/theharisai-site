@@ -17,9 +17,9 @@
   function priceHtml(p) {
     if (p.status !== "paid") return '<div class="price">Free</div>';
     var h = '<div class="price">$' + esc(p.price) + "<small>" + esc(p.price_note || "once") + "</small>";
-    var more = ["Free version available"];
+    var more = p.free_version === false ? [] : ["Free version available"];
     if (p.lifetime_price) more.push("Lifetime $" + esc(p.lifetime_price));
-    return h + "<span>" + more.join(" · ") + "</span></div>";
+    return h + (more.length ? "<span>" + more.join(" · ") + "</span>" : "") + "</div>";
   }
 
   function mediaHtml(p) {
@@ -64,6 +64,7 @@
 
   function apply(filter) {
     current = filter;
+    grid.classList.toggle("is-all", filter === "all");
     chips.forEach(function (c) { c.setAttribute("aria-pressed", c.dataset.filter === filter ? "true" : "false"); });
     var shown = 0;
     Array.prototype.forEach.call(grid.querySelectorAll(".card"), function (el) {
