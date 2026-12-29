@@ -3,7 +3,7 @@
   "date": "2026-12-18",
   "headline": "OMNITUBE 2 is here: Omni Shorts, Channel Doctor and 7 app languages",
   "notes": [
-    "2.0.9 (Windows): Omni Cinema Your videos (build or delete many at once) and Batch Builder from titles with the total cost first",
+    "2.0.9 (Windows and Mac): Omni Cinema Your videos (build or delete many at once) and Batch Builder from titles with the total cost first",
     "2.0.9: delete many Shorts at once, rename or delete your own styles, cloud builds never ask for local models",
     "2.0.9: How to use guide updated and translated into all 7 app languages",
     "2.0.8 (Windows): Omni Shorts 'Set up now' works again (it stopped with a TypeError in 2.0.6 and 2.0.7)",
@@ -32,5 +32,8 @@
   "installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.9/OMNITUBE_Setup_2.0.9.exe",
   "installer_size": 58647492,
   "portable_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.9/OMNITUBE_Portable_2.0.9.zip",
-  "mac_installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.9/OMNITUBE_Mac_2.0.9.dmg"
+  "mac_installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.9/OMNITUBE_Mac_2.0.9.dmg",
+  "mac_update_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.9/OMNITUBE_mac_update_2.0.9.zip",
+  "mac_update_sha256": "9dc78b94930c781bb4c191a97624eb65406a0c6fed2a2271c1570d7a38d6f21e",
+  "mac_update_size": 25805868
 }
