@@ -1,8 +1,10 @@
 {
-  "version": "2.0.10",
-  "date": "2026-12-30",
+  "version": "2.0.11",
+  "date": "2026-12-31",
   "headline": "OMNITUBE 2 is here: Omni Shorts, Channel Doctor and 7 app languages",
   "notes": [
+    "2.0.11 (Windows and Mac): Google AI clips use Google's new video model, Gemini Omni Flash, 3 to 15 seconds per clip. Google switched the old one off in October. Your Google key needs billing turned on",
+    "2.0.11: OpenAI pictures use GPT Image 2.6 Flare, because OpenAI switched the old picture model off in October",
     "2.0.10 (Windows and Mac): OpenAI voices moved to OpenAI's new voice model. OpenAI switches the old one off on 6 January 2027, so please update before then if you use OpenAI voices",
     "2.0.10: Onyx, Fable and Nova no longer exist at OpenAI. Videos that use them now get Cedar, Ballad and Marin",
     "2.0.9 (Windows and Mac): Omni Cinema Your videos (build or delete many at once) and Batch Builder from titles with the total cost first",
@@ -25,17 +27,17 @@
     "New glass look, new menu (Omni Cinema and Omni Shorts), Settings and Pro pages with tabs, help popups",
     "Free for every OMNITUBE buyer, Pro and Lifetime: your key keeps working"
   ],
-  "installer_file": "OMNITUBE_Setup_2.0.10.exe",
-  "update_file": "OMNITUBE_update_2.0.10.zip",
-  "portable_file": "OMNITUBE_Portable_2.0.10.zip",
-  "update_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.10/OMNITUBE_update_2.0.10.zip",
-  "update_size": 52777512,
-  "update_sha256": "49593e592c8df0f487c7a2060bc2f90fbcdb74a106c06b3d5c49441d32bf828b",
-  "installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.10/OMNITUBE_Setup_2.0.10.exe",
-  "installer_size": 58683565,
-  "portable_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.10/OMNITUBE_Portable_2.0.10.zip",
-  "mac_installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.10/OMNITUBE_Mac_2.0.10.dmg",
-  "mac_update_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.10/OMNITUBE_mac_update_2.0.10.zip",
-  "mac_update_sha256": "c004b8bdfbba0c8bfa2fc64c6ab5e7dc55e95a536d8aea6884755456d7e14623",
-  "mac_update_size": 25856054
+  "installer_file": "OMNITUBE_Setup_2.0.11.exe",
+  "update_file": "OMNITUBE_update_2.0.11.zip",
+  "portable_file": "OMNITUBE_Portable_2.0.11.zip",
+  "update_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.11/OMNITUBE_update_2.0.11.zip",
+  "update_size": 52786880,
+  "update_sha256": "8624f840ea3a7d7cae0b007183fd80cd83213f58cf3d118c688f9d96531a8410",
+  "installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.11/OMNITUBE_Setup_2.0.11.exe",
+  "installer_size": 58687353,
+  "portable_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.11/OMNITUBE_Portable_2.0.11.zip",
+  "mac_installer_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.11/OMNITUBE_Mac_2.0.11.dmg",
+  "mac_update_url": "https://github.com/Ai-Haris/omnitube-releases/releases/download/v2.0.11/OMNITUBE_mac_update_2.0.11.zip",
+  "mac_update_sha256": "4879da5866530dfc18ad9f189481af0a242576d1eedab27f9891c048ea7224a1",
+  "mac_update_size": 25866897
 }
