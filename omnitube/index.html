@@ -730,6 +730,16 @@ section{padding:96px 0;scroll-margin-top:72px}
 section+section{border-top:1px solid rgba(255,255,255,.05)}
 .sub{max-width:62ch}
 .sub.sm{font-size:16px}
+section.also{padding:40px 0}
+.alsoc{display:flex;align-items:center;gap:20px;padding:20px 24px;border:1px solid var(--line);border-radius:var(--r);background:rgba(255,255,255,.03);color:var(--text);text-decoration:none;transition:border-color .2s}
+.alsoc:hover{border-color:var(--line2)}
+.alsoc img{width:56px;height:56px;border-radius:14px;flex:none}
+.alsoc span{flex:1;min-width:0}
+.alsoc b{display:block;font:700 18px/1.3 Urbanist,sans-serif}
+.alsoc i{display:block;margin-top:4px;font-style:normal;font-size:15px;line-height:1.5;color:var(--muted)}
+.alsoc em{font:700 15px/1 Urbanist,sans-serif;white-space:nowrap}
+.alsoc em::after{content:" \2192"}
+@media(max-width:640px){.alsoc{flex-wrap:wrap;gap:14px;padding:18px}.alsoc span{flex:1 1 calc(100% - 72px)}.alsoc em{padding-left:70px}}
 h2{margin:10px 0 12px}
 .h3s{margin:56px 0 0;font:800 24px/1.2 Urbanist,sans-serif;letter-spacing:-.4px}
 .h3s+.sub{margin-top:8px}
@@ -1284,6 +1294,14 @@ details code{overflow-wrap:anywhere;word-break:break-word}
     <a class="btn" href="https://discord.gg/h5b4GgTXv" target="_blank" rel="noopener">Discord community</a>
     <a class="btn" href="https://www.instagram.com/theharis.ai/" target="_blank" rel="noopener">Instagram</a>
   </div>
+</div></section>
+
+<section class="also"><div class="wrap">
+  <a class="alsoc" href="/clipshlip/">
+    <img src="/clipshlip/icon.png" alt="" width="56" height="56" loading="lazy">
+    <span><b>ClipShlip, AI clipping app</b><i>Already have long videos? ClipShlip, also by Haris Ai, turns streams and podcasts into captioned vertical clips. Free for Windows and Mac.</i></span>
+    <em>See ClipShlip</em>
+  </a>
 </div></section>
 </main>
 
